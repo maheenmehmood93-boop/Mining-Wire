@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:11:50.976Z",
+ "updated": "2026-11-29T10:33:30.577Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -32,8 +32,9 @@
   {
    "source": "International Mining",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 12,
+   "seen": 12
   },
   {
    "source": "Mining Weekly",
@@ -78,37 +79,32 @@
   {
    "source": "GlobeNewswire",
    "section": "Drill results",
-   "ok": true,
-   "items": 12,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Intersects",
-   "ok": true,
-   "items": 2,
-   "seen": 2
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Mineral resource",
-   "ok": true,
-   "items": 11,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Assay results",
-   "ok": true,
-   "items": 10,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Exploration update",
-   "ok": true,
-   "items": 13,
-   "seen": 18
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "MINING.COM",
@@ -185,7 +181,7 @@
    "section": "",
    "ok": true,
    "items": 0,
-   "seen": 56
+   "seen": 77
   },
   {
    "source": "Pakistan Observer",
@@ -239,8 +235,9 @@
   {
    "source": "Chitral Times",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 0,
+   "seen": 10
   }
  ],
  "items": [
