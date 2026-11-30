@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:21:26.863Z",
+ "updated": "2026-11-30T01:58:20.102Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -32,8 +32,9 @@
   {
    "source": "International Mining",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 12,
+   "seen": 12
   },
   {
    "source": "Mining Weekly",
@@ -180,13 +181,13 @@
    "section": "",
    "ok": true,
    "items": 1,
-   "seen": 45
+   "seen": 47
   },
   {
    "source": "Pakistan Observer",
    "section": "",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "seen": 10
   },
   {
@@ -234,163 +235,19 @@
   {
    "source": "Chitral Times",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 0,
+   "seen": 10
   }
  ],
  "items": [
   {
-   "title": "Gunmen kill 11 coal miners in Pakistan's Balochistan",
-   "link": "https://www.mining.com/web/gunmen-kill-11-coal-miners-in-pakistans-balochistan/",
+   "title": "Balochistan needs socio-economic, educational interventions",
+   "link": "https://pakobserver.net/balochistan-needs-socio-economic-educational-interventions/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-11-29T18:48:02.000Z",
-   "summary": "Balochistan has been plagued by a separatist insurgency for years, making mining activities in the region a common target.",
-   "image": null,
-   "source": "MINING.COM",
-   "section": "Pakistan",
-   "scope": "International",
-   "region": "Pakistan",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [
-    "Coal"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "press": false
-  },
-  {
-   "title": "11 coal miners killed by armed men in Balochistan's Kohlu: police",
-   "link": "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-11-29T18:11:53.000Z",
-   "summary": "QUETTA: Eleven coal miners were kidnapped and later killed by armed men in Balochistan’s Kohlu on Sunday, according to police. Kohlu Senior Superintendent of Police (SSP) Tayyab Iqbal said the deceased used to work at Chamalang coal mines...",
-   "image": "https://i.dawn.com/large/2026/09/17090650e4d5db1.webp",
-   "source": "Dawn",
-   "section": "Pakistan",
-   "scope": "National",
-   "region": "Pakistan",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [
-    "Coal"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "Fatality / injury",
-   "country": "Pakistan",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "press": false
-  },
-  {
-   "title": "11 Chamalang Coal Mine Workers Abducted and Killed in Kohlu, Police Say",
-   "link": "https://thebalochistanpost.net/2026/11/11-chamalang-coal-mine-workers-abducted-and-killed-in-kohlu-police-say/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-11-29T17:48:24.000Z",
-   "summary": "At least 11 workers from the Chamalang coal mines were abducted and shot dead in Balochistan’s Kohlu district on Sunday, police said. The workers were travelling in two pickup vehicles when unidentified gunmen intercepted them in the Hosri...",
-   "image": null,
-   "source": "The Balochistan Post",
-   "section": "Balochistan",
-   "scope": "National",
-   "region": "Balochistan",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [
-    "Coal"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "Fatality / injury",
-   "country": "Pakistan",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "press": false
-  },
-  {
-   "title": "At least 11 coal miners gunned down in Balochistan's Kohlu: police",
-   "link": "https://www.brecorder.com/news/40451254/at-least-11-coal-miners-gunned-down-in-balochistans-kohlu-police",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-11-29T16:08:27.000Z",
-   "summary": "At least 11 coal mine workers were gunned down on Sunday by unidentified assailants in Balochistan’s Kohlu district, Aaj News reported citing police official. The incident took place in Jandran tehsil. According to police, all the victims...",
-   "image": "https://i.brecorder.com/large/2026/11/29225029cc7bf91.webp",
-   "source": "Business Recorder",
-   "section": "",
-   "scope": "National",
-   "region": "Pakistan",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [
-    "Coal"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "press": false
-  },
-  {
-   "title": "Kohlu attack: 11 local coal mine workers martyred, police confirm",
-   "link": "https://arynews.tv/kohlu-attack-11-local-coal-mine-workers-martyred-police-confirm",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-11-29T15:00:42.000Z",
-   "summary": "Kohlu attack: 11 local coal mine workers martyred, police confirm",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Kohlu.jpg",
-   "source": "ARY News",
-   "section": "",
-   "scope": "National",
-   "region": "Pakistan",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [
-    "Coal"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "press": false
-  },
-  {
-   "title": "CM Bugti Vows Justice After 11 Coal Miners Killed in Kohlu",
-   "link": "https://pakobserver.net/cm-bugti-vows-justice-after-11-coal-miners-killed-in-kohlu/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-11-29T14:39:37.000Z",
-   "summary": "At least 11 coal miners were killed after militants belonging to Fitna al-Hindustan attacked labourers in the Jandran area of…",
+   "date": "2026-11-30T01:57:47.000Z",
+   "summary": "&#160; Socio-economic deprivations remain one of the most significant challenges confronting Balochistan. Despite its mineral wealth, coastline, strategic location, and…",
    "image": null,
    "source": "Pakistan Observer",
    "section": "",
@@ -399,6 +256,53 @@
    "provinces": [
     "Balochistan"
    ],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "Pakistan",
+   "scope": "International",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "title": "Gunmen kill 11 coal miners in Pakistan's Balochistan",
+   "link": "https://www.mining.com/web/gunmen-kill-11-coal-miners-in-pakistans-balochistan/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-11-29T18:48:02.000Z",
+   "summary": "Balochistan has been plagued by a separatist insurgency for years, making mining activities in the region a common target.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Pakistan",
+   "press": false
+  },
+  {
+   "section": "Pakistan",
+   "scope": "National",
+   "provinces": [
+    "Balochistan"
+   ],
    "tags": [
     "Coal"
    ],
@@ -411,9 +315,151 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "11 coal miners killed by armed men in Balochistan's Kohlu: police",
+   "link": "https://www.dawn.com/news/2047910/11-coal-miners-killed-by-armed-men-in-balochistans-kohlu-police",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-11-29T18:11:53.000Z",
+   "summary": "QUETTA: Eleven coal miners were kidnapped and later killed by armed men in Balochistan’s Kohlu on Sunday, according to police. Kohlu Senior Superintendent of Police (SSP) Tayyab Iqbal said the deceased used to work at Chamalang coal mines...",
+   "image": "https://i.dawn.com/large/2026/09/17090650e4d5db1.webp",
+   "source": "Dawn",
+   "region": "Pakistan",
    "press": false
   },
   {
+   "section": "Balochistan",
+   "scope": "National",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Fatality / injury",
+   "country": "Pakistan",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "title": "11 Chamalang Coal Mine Workers Abducted and Killed in Kohlu, Police Say",
+   "link": "https://thebalochistanpost.net/2026/11/11-chamalang-coal-mine-workers-abducted-and-killed-in-kohlu-police-say/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-11-29T17:48:24.000Z",
+   "summary": "At least 11 workers from the Chamalang coal mines were abducted and shot dead in Balochistan’s Kohlu district on Sunday, police said. The workers were travelling in two pickup vehicles when unidentified gunmen intercepted them in the Hosri...",
+   "image": null,
+   "source": "The Balochistan Post",
+   "region": "Balochistan",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "National",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "title": "At least 11 coal miners gunned down in Balochistan's Kohlu: police",
+   "link": "https://www.brecorder.com/news/40451254/at-least-11-coal-miners-gunned-down-in-balochistans-kohlu-police",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-11-29T16:08:27.000Z",
+   "summary": "At least 11 coal mine workers were gunned down on Sunday by unidentified assailants in Balochistan’s Kohlu district, Aaj News reported citing police official. The incident took place in Jandran tehsil. According to police, all the victims...",
+   "image": "https://i.brecorder.com/large/2026/11/29225029cc7bf91.webp",
+   "source": "Business Recorder",
+   "region": "Pakistan",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "National",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "title": "Kohlu attack: 11 local coal mine workers martyred, police confirm",
+   "link": "https://arynews.tv/kohlu-attack-11-local-coal-mine-workers-martyred-police-confirm",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-11-29T15:00:42.000Z",
+   "summary": "Kohlu attack: 11 local coal mine workers martyred, police confirm",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Kohlu.jpg",
+   "source": "ARY News",
+   "region": "Pakistan",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "National",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Fatality / injury",
+   "country": "Pakistan",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "title": "CM Bugti Vows Justice After 11 Coal Miners Killed in Kohlu",
+   "link": "https://pakobserver.net/cm-bugti-vows-justice-after-11-coal-miners-killed-in-kohlu/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-11-29T14:39:37.000Z",
+   "summary": "At least 11 coal miners were killed after militants belonging to Fitna al-Hindustan attacked labourers in the Jandran area of…",
+   "image": null,
+   "source": "Pakistan Observer",
+   "region": "Pakistan",
+   "press": false
+  },
+  {
+   "section": "Pakistan",
+   "scope": "National",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Fatality / injury",
+   "country": "Pakistan",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
    "title": "11 coal miners killed by militants in Balochistan's Kohlu",
    "link": "https://www.geo.tv/latest/693128-11-coal-miners-killed-by-militants-in-balochistans-kohlu",
    "via": "",
@@ -422,9 +468,12 @@
    "summary": "This representational image shows miners working inside a coal mine. — AFPAttack carried out by Fitna al-Hindustan terrorists: official.Victims were working at Chamalang coal mines: police.Authorities cordoned off area, launched search...",
    "image": null,
    "source": "Geo News",
-   "section": "Pakistan",
-   "scope": "National",
    "region": "Pakistan",
+   "press": false
+  },
+  {
+   "section": "Safety search",
+   "scope": "National",
    "provinces": [
     "Balochistan"
    ],
@@ -440,9 +489,6 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
-   "press": false
-  },
-  {
    "title": "11 coal mine workers abducted and killed in Balochistan",
    "link": "https://thefrontierpost.com/11-coal-mine-workers-abducted-and-killed-in-balochistan/",
    "via": "",
@@ -451,9 +497,12 @@
    "summary": "F.P. Report QUETTA: Eleven coal mine workers were abducted and killed in Pakistan's southwestern Balochistan province, prompting police to launch a search operation in the area, officials said on Sunday. The incident occurred in the Hoshri...",
    "image": null,
    "source": "The Frontier Post",
-   "section": "Safety search",
-   "scope": "National",
    "region": "Peshawar",
+   "press": false
+  },
+  {
+   "section": "Balochistan",
+   "scope": "National",
    "provinces": [
     "Balochistan"
    ],
@@ -469,9 +518,6 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
-   "press": false
-  },
-  {
    "title": "11 coal miners killed after being abducted in Kohlu district: police",
    "link": "https://tribune.com.pk/story/2642998/11-coal-miners-killed-after-being-abducted-in-kohlu-district-police",
    "via": "",
@@ -480,24 +526,7 @@
    "summary": "Armed assailants intercepted vehicles, offloaded workers, and subsequently killed them in nearby area, says SP Kohlu",
    "image": null,
    "source": "The Express Tribune",
-   "section": "Balochistan",
-   "scope": "National",
    "region": "Pakistan",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [
-    "Coal"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "Fatality / injury",
-   "country": "Pakistan",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
    "press": false
   },
   {
@@ -890,17 +919,8 @@
    "press": false
   },
   {
-   "title": "Mancala gives employees a stake in underground mining performance",
-   "link": "https://www.mining-technology.com/analysis/mancala-gives-employees-a-stake-in-underground-mining-performance/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-11-27T17:20:07.000Z",
-   "summary": "Australian underground mining contractor Mancala Group is combining flexible contracting arrangements with a workforce profit-sharing scheme",
-   "image": null,
-   "source": "Mining Technology",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -912,6 +932,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Mancala gives employees a stake in underground mining performance",
+   "link": "https://www.mining-technology.com/analysis/mancala-gives-employees-a-stake-in-underground-mining-performance/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-11-27T17:20:07.000Z",
+   "summary": "Australian underground mining contractor Mancala Group is combining flexible contracting arrangements with a workforce profit-sharing scheme",
+   "image": null,
+   "source": "Mining Technology",
+   "region": "Global",
    "press": false
   },
   {
@@ -21253,37 +21282,6 @@
    "image": "https://i.dawn.com/large/2026/11/131819513aea289.webp",
    "source": "Dawn",
    "region": "Pakistan",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Gold",
-    "Copper"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "Discovery",
-   "exMetals": [
-    "Copper",
-    "Gold"
-   ],
-   "exHighlight": "",
-   "exCountry": "Canada",
-   "exRegion": "Newfoundland and Labrador",
-   "title": "Sponsored Resource Review video: Krinor seeks Newfoundland’s next big copper find",
-   "link": "https://www.northernminer.com/video/sponsored-resource-review-video-krinor-seeks-newfoundlands-next-big-copper-find/1003897818/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-11-13T14:58:06.000Z",
-   "summary": "Newfoundland’s next major discovery could come from overlooked copper-gold porphyry systems, Krinor Resources President Peter Dimmell says. The veteran geologist pointed to Pirate Gold (TSXV:...",
-   "image": null,
-   "source": "The Northern Miner",
-   "region": "North America",
    "press": false
   }
  ]
