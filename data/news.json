@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:21:11.658Z",
+ "updated": "2026-12-13T10:01:18.066Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -124,7 +124,7 @@
    "source": "Dawn",
    "section": "Pakistan",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 30
   },
   {
@@ -166,14 +166,14 @@
    "source": "Daily Times",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 10
   },
   {
    "source": "Geo News",
    "section": "Pakistan",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 20
   },
   {
@@ -181,7 +181,7 @@
    "section": "",
    "ok": true,
    "items": 0,
-   "seen": 66
+   "seen": 83
   },
   {
    "source": "Pakistan Observer",
@@ -194,7 +194,7 @@
    "source": "The Frontier Post",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 10
   },
   {
@@ -242,17 +242,121 @@
  ],
  "items": [
   {
-   "title": "Epiroc continues to grow &#8216;in China, for China' GIA underground business",
-   "link": "https://im-mining.com/2026/12/12/epiroc-continues-to-grow-in-china-for-china-gia-underground-business/",
+   "title": "Taj Mahal marble panel sells for £101,850 amid Indian outrage",
+   "link": "https://dailytimes.com.pk/1595461/taj-mahal-marble-panel-sells-for-101850-amid-indian-outrage/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-12T19:30:14.000Z",
-   "summary": "There is a significant market for mid-tier machines and brands within China, which in some cases are made by companies which are still owned and developed by the major Western OEMs. While the likes of Sandvik, Caterpillar and Epiroc do...",
+   "date": "2026-12-13T09:41:59.000Z",
+   "summary": "A marble panel taken from India's iconic Taj Mahal has sold for £101,850 at a London auction, sparking criticism in India. The artefact fetched more than three times its highest pre-sale estimate of £30,000. Its sale has renewed debate...",
    "image": null,
-   "source": "International Mining",
+   "source": "Daily Times",
+   "section": "",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [],
+   "tags": [
+    "Marble & stone"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Sarfraz Bugti vows to resume Barrick Gold operations in Balochistan within a year",
+   "link": "https://thefrontierpost.com/sarfraz-bugti-vows-to-resume-barrick-gold-operations-in-balochistan-within-a-year/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-13T08:49:03.000Z",
+   "summary": "F.P. Report QUETTA : Balochistan Chief Minister Sarfraz Bugti has expressed confidence that the provincial government will succeed in addressing Barrick Gold’s concerns and facilitating the resumption of its operations within a year. In a...",
+   "image": null,
+   "source": "The Frontier Post",
+   "section": "",
+   "scope": "National",
+   "region": "Peshawar",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [
+    "Gold"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Balochistan CM vows early revival of Reko Diq project",
+   "link": "https://www.geo.tv/latest/694897-balochistan-cm-vows-early-revival-of-reko-diq-mining-project",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-13T05:37:00.000Z",
+   "summary": "Balochistan Chief Minister Mir Sarfraz Bugti speaks during a media briefing in Quetta, Balochistan. &mdash; Radio Pakistan/FileCM Bugti hopes to address Canada-based company's security concerns.Says govt to negotiate with company to review...",
+   "image": null,
+   "source": "Geo News",
+   "section": "Pakistan",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": true,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Turbat residents pay tribute to Reko Diq attack victims",
+   "link": "https://www.dawn.com/news/2050902/turbat-residents-pay-tribute-to-reko-diq-attack-victims",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-12T23:40:04.000Z",
+   "summary": "GWADAR: A silent walk and a floral tribute were held in Turbat on Saturday to honour four of the victims of last week’s attack on the Reko Diq copper-gold mining project in Chagai. The four victims included Pakistani engineer Naseer...",
+   "image": "https://i.dawn.com/large/2026/12/070319206708941.webp",
+   "source": "Dawn",
+   "section": "Pakistan",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [
+    "Gold",
+    "Copper"
+   ],
+   "mining": true,
+   "chagaiSecurity": true,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -264,6 +368,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Epiroc continues to grow &#8216;in China, for China' GIA underground business",
+   "link": "https://im-mining.com/2026/12/12/epiroc-continues-to-grow-in-china-for-china-gia-underground-business/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-12T19:30:14.000Z",
+   "summary": "There is a significant market for mid-tier machines and brands within China, which in some cases are made by companies which are still owned and developed by the major Western OEMs. While the likes of Sandvik, Caterpillar and Epiroc do...",
+   "image": null,
+   "source": "International Mining",
+   "region": "Global",
    "press": false
   },
   {
@@ -821,6 +934,21 @@
    "press": false
   },
   {
+   "section": "",
+   "scope": "International",
+   "provinces": [],
+   "tags": [
+    "Lithium"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
    "title": "POSCO acquires 30% stake in MinRes lithium venture",
    "link": "https://www.mining-technology.com/news/posco-30-stake-minres-lithium-venture/",
    "via": "",
@@ -829,9 +957,12 @@
    "summary": "Mineral Resources (MinRes) has completed a $765m deal under which POSCO acquired a 30% stake in LithCo, which holds MinRes interests in two lithium operations.",
    "image": null,
    "source": "Mining Technology",
+   "region": "Global",
+   "press": false
+  },
+  {
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Lithium"
@@ -845,9 +976,6 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
-   "press": false
-  },
-  {
    "title": "EC designates E3 Lithium’s Clearwater as strategic project",
    "link": "https://www.mining-technology.com/news/e3-lithiums-clearwater-strategic-project/",
    "via": "",
@@ -856,22 +984,7 @@
    "summary": "E3 Lithium’s Clearwater Project has been designated as strategic project by the European Commission (EC) under the EU Critical Raw Materials Act (CRMA).",
    "image": null,
    "source": "Mining Technology",
-   "section": "",
-   "scope": "International",
    "region": "Global",
-   "provinces": [],
-   "tags": [
-    "Lithium"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
    "press": false
   },
   {
@@ -927,17 +1040,8 @@
    "press": false
   },
   {
-   "title": "From cost to carbon footprint: Four key areas mine operators are focused on for 2027",
-   "link": "https://www.mining-technology.com/sponsored/four-key-areas-mine-operators-are-focused-on-for-2027/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-11T11:50:05.000Z",
-   "summary": "Drawing on Mobil™’s extensive experience and technical expertise, we take a look ahead to the key areas mine operators are prioritising in 2027.",
-   "image": null,
-   "source": "Mining Technology",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -949,6 +1053,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "From cost to carbon footprint: Four key areas mine operators are focused on for 2027",
+   "link": "https://www.mining-technology.com/sponsored/four-key-areas-mine-operators-are-focused-on-for-2027/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-11T11:50:05.000Z",
+   "summary": "Drawing on Mobil™’s extensive experience and technical expertise, we take a look ahead to the key areas mine operators are prioritising in 2027.",
+   "image": null,
+   "source": "Mining Technology",
+   "region": "Global",
    "press": false
   },
   {
@@ -21375,108 +21488,6 @@
    "image": null,
    "source": "Canadian Mining Journal",
    "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Coal"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Anglo American completes $3.9B deal for steelmaking coal business in Australia",
-   "link": "https://www.canadianminingjournal.com/news/anglo-american-completes-3-9b-deal-for-steelmaking-coal-business-in-australia/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-11-30T15:49:04.000Z",
-   "summary": "The divestment comes as Anglo American reshapes its portfolio ahead of its merger with Teck Resources.",
-   "image": null,
-   "source": "Canadian Mining Journal",
-   "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "TruSilver enters US markets following OTCQB listing",
-   "link": "https://www.canadianminingjournal.com/news/trusilver-enters-us-markets-following-otcqb-listing/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-11-30T15:26:17.000Z",
-   "summary": "Following its recent listings on the Toronto Stock Exchange Venture (TSXV) and the Frankfurt Stock Exchange (FSE), TruSilver Metals (TSXV: TAG, FSE: [...]",
-   "image": null,
-   "source": "Canadian Mining Journal",
-   "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Cornell students win Dubai award for biomining innovation",
-   "link": "https://www.canadianminingjournal.com/news/cornell-students-win-dubai-award-for-biomining-innovation/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-11-30T15:03:15.000Z",
-   "summary": "Gigatonne Bio was honoured at this year’s Dubai Future Solutions summit for its technology that uses engineered bacteria to recover critical metals [...]",
-   "image": null,
-   "source": "Canadian Mining Journal",
-   "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Greenland Mines doubles Sarfartoq exploration footprint",
-   "link": "https://www.mining.com/greenland-mines-doubles-sarfartoq-exploration-footprint/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-11-30T15:01:48.000Z",
-   "summary": "The company plans to use the new licence to investigate ground east of the Sarfartoq carbonatite complex.",
-   "image": null,
-   "source": "MINING.COM",
-   "region": "Global",
    "press": false
   }
  ]
