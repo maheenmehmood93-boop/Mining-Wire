@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:51:45.656Z",
+ "updated": "2026-12-18T02:26:40.048Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -32,8 +32,9 @@
   {
    "source": "International Mining",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 12,
+   "seen": 12
   },
   {
    "source": "Mining Weekly",
@@ -59,7 +60,7 @@
    "source": "Mining.com.au",
    "section": "",
    "ok": false,
-   "error": "no items found in feed"
+   "error": "HTTP 502"
   },
   {
    "source": "MINING.COM",
@@ -78,37 +79,32 @@
   {
    "source": "GlobeNewswire",
    "section": "Drill results",
-   "ok": true,
-   "items": 13,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Intersects",
-   "ok": true,
-   "items": 2,
-   "seen": 2
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Mineral resource",
-   "ok": true,
-   "items": 10,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Assay results",
-   "ok": true,
-   "items": 11,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Exploration update",
-   "ok": true,
-   "items": 14,
-   "seen": 19
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "MINING.COM",
@@ -163,7 +159,7 @@
    "source": "Business Recorder",
    "section": "",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "seen": 30
   },
   {
@@ -191,7 +187,7 @@
    "source": "Pakistan Observer",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 10
   },
   {
@@ -239,23 +235,45 @@
   {
    "source": "Chitral Times",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 0,
+   "seen": 10
   }
  ],
  "items": [
   {
-   "title": "Utah backs Great Salt Lake lithium project that could double US output",
-   "link": "https://www.mining.com/utah-backs-great-salt-lake-lithium-project-that-could-double-us-output/",
+   "title": "Reko Diq: Security, stability &#038; development",
+   "link": "https://pakobserver.net/reko-diq-security-stability-development/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-17T22:29:52.000Z",
-   "summary": "The state has signed its first royalty agreement for lithium production using non-evaporative direct lithium extraction technology.",
+   "date": "2026-12-18T00:33:30.000Z",
+   "summary": "&#160; THE terrorist attack on the Reko Diq copper-gold mining project in Balochistan’s Chagai district is a major setback for…",
    "image": null,
-   "source": "MINING.COM",
+   "source": "Pakistan Observer",
+   "section": "",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [
+    "Gold",
+    "Copper"
+   ],
+   "mining": true,
+   "chagaiSecurity": true,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Lithium"
@@ -269,20 +287,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Utah backs Great Salt Lake lithium project that could double US output",
+   "link": "https://www.mining.com/utah-backs-great-salt-lake-lithium-project-that-could-double-us-output/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-17T22:29:52.000Z",
+   "summary": "The state has signed its first royalty agreement for lithium production using non-evaporative direct lithium extraction technology.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
-   "title": "Hormuz crisis to push global coal demand to record high",
-   "link": "https://www.northernminer.com/news/hormuz-crisis-to-push-global-coal-demand-to-record-high/1003903648/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-17T21:55:00.000Z",
-   "summary": "Global coal demand is set to hit a record 8.9 billion tonnes this year as supply disruptions through the Strait of Hormuz have driven up...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [
     "Coal"
@@ -296,6 +314,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Hormuz crisis to push global coal demand to record high",
+   "link": "https://www.northernminer.com/news/hormuz-crisis-to-push-global-coal-demand-to-record-high/1003903648/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-17T21:55:00.000Z",
+   "summary": "Global coal demand is set to hit a record 8.9 billion tonnes this year as supply disruptions through the Strait of Hormuz have driven up...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
@@ -326,17 +353,8 @@
    "press": false
   },
   {
-   "title": "London Symposium video: Cameco accepts Operator of the Year award",
-   "link": "https://www.northernminer.com/video/london-symposium-video-cameco-accepts-operator-of-the-year-award/1003903654/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-17T21:45:54.000Z",
-   "summary": "Governments seeking to secure critical minerals supplies risk destroying value by encouraging production before buyers are ready, Cameco (TSX: CCO; NYSE: CCJ) President and Chief...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -348,6 +366,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "London Symposium video: Cameco accepts Operator of the Year award",
+   "link": "https://www.northernminer.com/video/london-symposium-video-cameco-accepts-operator-of-the-year-award/1003903654/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-17T21:45:54.000Z",
+   "summary": "Governments seeking to secure critical minerals supplies risk destroying value by encouraging production before buyers are ready, Cameco (TSX: CCO; NYSE: CCJ) President and Chief...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
@@ -408,17 +435,8 @@
    "press": false
   },
   {
-   "title": "Talon makes second Boulderdash nickel-copper discovery",
-   "link": "https://www.mining.com/talon-makes-second-boulderdash-nickel-copper-discovery/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-17T21:00:00.000Z",
-   "summary": "Talon aims to expand domestic supplies of nickel and copper to reduce imported critical minerals used in the US.",
-   "image": null,
-   "source": "MINING.COM",
    "section": "Exploration search",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Copper",
@@ -433,20 +451,72 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Talon makes second Boulderdash nickel-copper discovery",
+   "link": "https://www.mining.com/talon-makes-second-boulderdash-nickel-copper-discovery/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-17T21:00:00.000Z",
+   "summary": "Talon aims to expand domestic supplies of nickel and copper to reduce imported critical minerals used in the US.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
-   "title": "Mining Americas boosts Gold Rock resource 17%",
-   "link": "https://www.mining.com/mining-americas-boosts-gold-rock-resource-17-2/",
+   "title": "Huawei delivers comprehensive autonomous ecosystem for high altitude Dahongliutan lithium mine",
+   "link": "https://im-mining.com/2026/12/17/huawei-delivers-comprehensive-autonomous-ecosystem-for-high-altitude-dahongliutan-lithium-mine/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-17T19:01:00.000Z",
-   "summary": "The update is a first for the deposit since 2021.",
+   "date": "2026-12-17T20:59:54.000Z",
+   "summary": "The hard rock lithium - spodumene - mine in Dahongliutan, Xinjiang is one of China's high altitude mining operations at 5,200 m which therefore means altitude-related issues for workers and operators. However, today hundreds of intelligent...",
+   "image": null,
+   "source": "International Mining",
+   "section": "",
+   "scope": "International",
+   "region": "Global",
+   "provinces": [],
+   "tags": [
+    "Lithium"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Arca lands $84 million carbon removal deal to turn Quebec mine waste into climate solution",
+   "link": "https://www.mining.com/arca-lands-84-million-carbon-removal-deal-to-turn-quebec-mine-waste-into-climate-solution/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-17T20:54:33.000Z",
+   "summary": "Development at the former Bell mine will establish a first-of-its-kind commercial plant designed to remove approximately 24,000 tonnes of carbon dioxide annually.",
    "image": null,
    "source": "MINING.COM",
    "section": "",
    "scope": "International",
    "region": "Global",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "International",
    "provinces": [],
    "tags": [
     "Gold"
@@ -460,6 +530,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Mining Americas boosts Gold Rock resource 17%",
+   "link": "https://www.mining.com/mining-americas-boosts-gold-rock-resource-17-2/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-17T19:01:00.000Z",
+   "summary": "The update is a first for the deposit since 2021.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
@@ -621,17 +700,8 @@
    "press": false
   },
   {
-   "title": "Anglo American faces penalties over Chile discharges",
-   "link": "https://www.northernminer.com/news/anglo-american-faces-penalties-over-chile-discharges/1003903661/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-17T16:33:00.000Z",
-   "summary": "Chile’s Superintendency of the Environment (SMA) filed three administrative charges against Anglo American Sur, the Chilean subsidiary of Anglo American (LSE: AAL) after discharges from...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -643,6 +713,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Anglo American faces penalties over Chile discharges",
+   "link": "https://www.northernminer.com/news/anglo-american-faces-penalties-over-chile-discharges/1003903661/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-17T16:33:00.000Z",
+   "summary": "Chile’s Superintendency of the Environment (SMA) filed three administrative charges against Anglo American Sur, the Chilean subsidiary of Anglo American (LSE: AAL) after discharges from...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
@@ -726,17 +805,8 @@
    "press": false
   },
   {
-   "title": "Antofagasta starts testing $4.4B Centinela plant",
-   "link": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-17T15:10:00.000Z",
-   "summary": "Antofagasta (LSE: ANTO) has begun testing the second concentrator at its $4.4-billion (C$6.4-billion) expansion of its Centinela copper mine in northern Chile, where construction was...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [
     "Copper"
@@ -750,6 +820,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Antofagasta starts testing $4.4B Centinela plant",
+   "link": "https://www.northernminer.com/news/antofagasta-starts-testing-4-4b-centinela-plant/1003903659/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-17T15:10:00.000Z",
+   "summary": "Antofagasta (LSE: ANTO) has begun testing the second concentrator at its $4.4-billion (C$6.4-billion) expansion of its Centinela copper mine in northern Chile, where construction was...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
@@ -857,17 +936,8 @@
    "press": false
   },
   {
-   "title": "West Point extends Arizona gold zone at depth",
-   "link": "https://www.mining.com/west-point-extends-arizona-gold-zone-at-depth/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-17T13:14:53.000Z",
-   "summary": "The results are the first from a fully funded 30,000-metre drilling campaign at Gold Chain.",
-   "image": null,
-   "source": "MINING.COM",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Gold"
@@ -883,6 +953,15 @@
    "exHighlight": "",
    "exCountry": "United States",
    "exRegion": "Arizona",
+   "title": "West Point extends Arizona gold zone at depth",
+   "link": "https://www.mining.com/west-point-extends-arizona-gold-zone-at-depth/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-17T13:14:53.000Z",
+   "summary": "The results are the first from a fully funded 30,000-metre drilling campaign at Gold Chain.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
@@ -21419,89 +21498,6 @@
    "image": null,
    "source": "Mining Technology",
    "region": "Global",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Gold"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Gold Fields hits back at Northern Star’s takeover claims",
-   "link": "https://www.mining.com/gold-fields-hits-back-at-northern-stars-takeover-claims/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T09:57:00.000Z",
-   "summary": "The South African miner defends its revised proposal as shareholder Elliott Management presses for talks.",
-   "image": null,
-   "source": "MINING.COM",
-   "region": "Global",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Gold"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Zijin Longking ships fleet of ZL150E battery trucks to Akyem gold mine in Ghana",
-   "link": "https://im-mining.com/2026/12/04/zijin-longking-ships-fleet-of-zl150e-battery-trucks-to-akyem-gold-mine-in-ghana/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T09:41:54.000Z",
-   "summary": "Recently a fleet of ZL150E battery electric mining trucks, independently developed by Zijin Mining-owned Zijin Longking, was shipped to Zijin's Akyem gold mine in Ghana, West Africa, marking a new stage for the company's pure electric...",
-   "image": null,
-   "source": "International Mining",
-   "region": "Global",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Gold",
-    "Copper",
-    "Silver"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Kapa Gold signs option to acquire California base and precious metals mine",
-   "link": "https://www.miningweekly.com/article/kapa-gold-signs-option-to-acquire-california-base-and-precious-metals-mine-2026-12-04",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T09:34:00.000Z",
-   "summary": "TSX-V-listed Kapa Gold has signed an option agreement to acquire a 100% interest in the TelBear copper/silver/gold project, in California, in the US. The option agreement covers an initial period to November 2027, followed by a further...",
-   "image": null,
-   "source": "Mining Weekly",
-   "region": "Africa",
    "press": false
   }
  ]
