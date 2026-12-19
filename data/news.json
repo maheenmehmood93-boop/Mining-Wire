@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:22:25.592Z",
+ "updated": "2026-12-19T13:19:12.499Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -60,7 +60,7 @@
    "source": "Mining.com.au",
    "section": "",
    "ok": false,
-   "error": "HTTP 502"
+   "error": "no items found in feed"
   },
   {
    "source": "MINING.COM",
@@ -138,7 +138,7 @@
    "source": "The Express Tribune",
    "section": "Pakistan",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "seen": 38
   },
   {
@@ -159,14 +159,14 @@
    "source": "Business Recorder",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 30
   },
   {
    "source": "Daily Times",
    "section": "",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "seen": 10
   },
   {
@@ -180,21 +180,21 @@
    "source": "ARY News",
    "section": "",
    "ok": true,
-   "items": 1,
-   "seen": 78
+   "items": 2,
+   "seen": 106
   },
   {
    "source": "Pakistan Observer",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 10
   },
   {
    "source": "The Frontier Post",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 10
   },
   {
@@ -222,7 +222,7 @@
    "source": "The Frontier Post",
    "section": "Safety search",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "seen": 10
   },
   {
@@ -242,17 +242,116 @@
  ],
  "items": [
   {
-   "title": "Another oil tanker hits mine and catches fire in Strait of Hormuz",
-   "link": "https://dailytimes.com.pk/1598712/another-oil-tanker-hits-mine-and-catches-fire-in-strait-of-hormuz/",
+   "title": "Rescuers make final push after deadly India mine blast",
+   "link": "https://thefrontierpost.com/rescuers-make-final-push-after-deadly-india-mine-blast/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-19T06:05:31.000Z",
-   "summary": "Maritime tensions escalated sharply in the Strait of Hormuz after another oil tanker struck a naval mine. Following the powerful underwater blast, a massive fire broke out aboard the commercial vessel. Consequently, this latest incident...",
+   "date": "2026-12-19T12:48:35.000Z",
+   "summary": "ASANSOL, India (AFP) : Rescue teams will enter the final stages of their search on Saturday, nearly a week after an explosion at an India coal mine killed 42 workers, authorities said. A methane gas explosion at the Chinakuri mine in West...",
    "image": null,
-   "source": "Daily Times",
+   "source": "The Frontier Post",
+   "section": "Safety search",
+   "scope": "National",
+   "region": "Peshawar",
+   "provinces": [],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Explosion / fire",
+   "country": "India",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Pakistan to brief foreign missions on Reko Diq attack investigation",
+   "link": "https://pakobserver.net/pakistan-to-brief-foreign-missions-on-reko-diq-attack-investigation/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-19T09:20:16.000Z",
+   "summary": "ISLAMABAD - Pakistan has called on the international community to take practical and coordinated measures against terrorist organisations operating from…",
+   "image": null,
+   "source": "Pakistan Observer",
    "section": "",
    "scope": "National",
    "region": "Pakistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": true,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Hopes for India coal-mine blast survivors fade as flooding hampers rescue",
+   "link": "https://arynews.tv/hopes-for-india-coal-mine-blast-survivors-fade-as-flooding-hampers-rescue",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-19T09:06:34.000Z",
+   "summary": "Hopes for India coal-mine blast survivors fade as flooding hampers rescue",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/India-coal-mine-blast.jpg",
+   "source": "ARY News",
+   "section": "",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Explosion / fire",
+   "country": "India",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Hopes fade for survivors of India coal mine blast with 42 dead",
+   "link": "https://www.brecorder.com/news/40454382/hopes-fade-for-survivors-of-india-coal-mine-blast-with-42-dead",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-19T07:29:48.000Z",
+   "summary": "ASANSOL: Chances of reaching survivors from a coal mine explosion in eastern India dwindled on Saturday, as rescuers struggled through toxic gases and debris to find more than a dozen workers nearly a week after the blast that has killed...",
+   "image": "https://i.brecorder.com/large/2026/12/17102159e41f3d2.webp",
+   "source": "Business Recorder",
+   "section": "",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Explosion / fire",
+   "country": "India",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "National",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -264,6 +363,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Another oil tanker hits mine and catches fire in Strait of Hormuz",
+   "link": "https://dailytimes.com.pk/1598712/another-oil-tanker-hits-mine-and-catches-fire-in-strait-of-hormuz/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-19T06:05:31.000Z",
+   "summary": "Maritime tensions escalated sharply in the Strait of Hormuz after another oil tanker struck a naval mine. Following the powerful underwater blast, a massive fire broke out aboard the commercial vessel. Consequently, this latest incident...",
+   "image": null,
+   "source": "Daily Times",
+   "region": "Pakistan",
    "press": false
   },
   {
@@ -480,17 +588,8 @@
    "press": false
   },
   {
-   "title": "Reko Diq probe findings to be shared with embassies",
-   "link": "https://tribune.com.pk/story/2646300/reko-diq-probe-findings-to-be-shared-with-embassies",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T19:53:21.000Z",
-   "summary": "FO cautiously welcomes Taliban leader's end-of-jihad remarks",
-   "image": null,
-   "source": "The Express Tribune",
    "section": "Pakistan",
    "scope": "National",
-   "region": "Pakistan",
    "provinces": [
     "Balochistan"
    ],
@@ -504,6 +603,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Reko Diq probe findings to be shared with embassies",
+   "link": "https://tribune.com.pk/story/2646300/reko-diq-probe-findings-to-be-shared-with-embassies",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T19:53:21.000Z",
+   "summary": "FO cautiously welcomes Taliban leader's end-of-jihad remarks",
+   "image": null,
+   "source": "The Express Tribune",
+   "region": "Pakistan",
    "press": false
   },
   {
@@ -21404,114 +21512,6 @@
    "image": null,
    "source": "Geo News",
    "region": "Pakistan",
-   "press": false
-  },
-  {
-   "section": "Balochistan",
-   "scope": "National",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": true,
-   "safetyType": "Fatality / injury",
-   "country": "Pakistan",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "8 people killed, 7 terrorists neutralised, over 1,000 employees rescued as Reko Diq operation concludes",
-   "link": "https://tribune.com.pk/story/2644027/terrorists-attack-reko-diq-camp-in-chagai-take-foreign-nationals-citizens-hostage-cm-bugti",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T23:29:26.000Z",
-   "summary": "Three foreign employees, five Pakistanis among those killed, one soldier also embraces martyrdom in rescue operation",
-   "image": null,
-   "source": "The Express Tribune",
-   "region": "Pakistan",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Gold"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "London Symposium: Gold to gain from rearmament",
-   "link": "https://www.northernminer.com/news/london-symposium-gold-to-gain-from-global-rearmament/1003898666/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T20:15:46.000Z",
-   "summary": "LONDON - Rising defence spending and mounting government debt could drive gold prices higher for years to come, says Paul Brink, CEO of Franco-Nevada (TSX:...",
-   "image": null,
-   "source": "The Northern Miner",
-   "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Gold"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Gold Fields hits back at Northern Star’s deal claims",
-   "link": "https://www.northernminer.com/news/gold-fields-hits-back-at-northern-stars-deal-claims/1003898670/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T20:10:00.000Z",
-   "summary": "Gold Fields (JSE, NYSE: GFI) has disputed takeover target Northern Star Resources’ (ASX: NST) account of its attempts to engage with the Australian gold miner’s...",
-   "image": null,
-   "source": "The Northern Miner",
-   "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Silver"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Santacruz keys on Mexico with Southern Silver deal",
-   "link": "https://www.northernminer.com/news/santacruz-expands-mexico-push-with-205m-southern-silver-deal/1003898640/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T20:05:26.000Z",
-   "summary": "Santacruz Silver Mining (TSX: SCZ; Nasdaq: SCZM) agreed to buy Southern Silver Exploration (TSXV: SSV; US-OTC: SSVFF) for about $205 million (US$143 million) in stock,...",
-   "image": null,
-   "source": "The Northern Miner",
-   "region": "North America",
    "press": false
   }
  ]
