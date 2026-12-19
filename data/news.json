@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:12:30.474Z",
+ "updated": "2026-12-19T00:37:03.883Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -32,9 +32,8 @@
   {
    "source": "International Mining",
    "section": "",
-   "ok": true,
-   "items": 12,
-   "seen": 12
+   "ok": false,
+   "error": "HTTP 415"
   },
   {
    "source": "Mining Weekly",
@@ -60,7 +59,7 @@
    "source": "Mining.com.au",
    "section": "",
    "ok": false,
-   "error": "HTTP 502"
+   "error": "no items found in feed"
   },
   {
    "source": "MINING.COM",
@@ -79,32 +78,37 @@
   {
    "source": "GlobeNewswire",
    "section": "Drill results",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 13,
+   "seen": 20
   },
   {
    "source": "GlobeNewswire",
    "section": "Intersects",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 2,
+   "seen": 2
   },
   {
    "source": "GlobeNewswire",
    "section": "Mineral resource",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 10,
+   "seen": 20
   },
   {
    "source": "GlobeNewswire",
    "section": "Assay results",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 11,
+   "seen": 20
   },
   {
    "source": "GlobeNewswire",
    "section": "Exploration update",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 14,
+   "seen": 19
   },
   {
    "source": "MINING.COM",
@@ -193,14 +197,16 @@
   {
    "source": "The Frontier Post",
    "section": "",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "items": 0,
+   "seen": 10
   },
   {
    "source": "The Frontier Post",
    "section": "Chagai search",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "items": 8,
+   "seen": 10
   },
   {
    "source": "Daily Pakistan",
@@ -219,8 +225,9 @@
   {
    "source": "The Frontier Post",
    "section": "Safety search",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "items": 2,
+   "seen": 10
   },
   {
    "source": "Daily Pakistan",
@@ -232,24 +239,64 @@
   {
    "source": "Chitral Times",
    "section": "",
-   "ok": true,
-   "items": 0,
-   "seen": 10
+   "ok": false,
+   "error": "HTTP 415"
   }
  ],
  "items": [
   {
-   "title": "Sprott, Yellow Cake eye $10B uranium fund tie-up",
-   "link": "https://www.northernminer.com/news/sprott-yellow-cake-eye-10b-uranium-fund/1003903693/",
+   "title": "Op-Ed: Software vs Bootware",
+   "link": "https://www.mining.com/op-ed-software-vs-bootware/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-18T20:30:35.000Z",
-   "summary": "The Sprott Physical Uranium Trust (TSX: U.U for USD; U.UN for CAD) and Britain’s Yellow Cake (LSE: YCA) are in advanced merger talks that would create...",
+   "date": "2026-12-18T22:48:30.000Z",
+   "summary": "AI may be able to help define drill targets, but it has its limitations, writes Caspian Tavallali.",
    "image": null,
-   "source": "The Northern Miner",
+   "source": "MINING.COM",
    "section": "",
    "scope": "International",
-   "region": "North America",
+   "region": "Global",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "US Department of Energy awards UTEP $2.5 million grant to fund master's in mining",
+   "link": "https://www.mining.com/us-department-of-energy-awards-utep-2-5-million-grant-to-fund-masters-in-mining/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T22:18:35.000Z",
+   "summary": "Launching in the fall of 2027, the new master’s will be geared towards those who already work in the mining field, but do not have a mining degree.",
+   "image": null,
+   "source": "MINING.COM",
+   "section": "",
+   "scope": "International",
+   "region": "Global",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "International",
    "provinces": [],
    "tags": [
     "Uranium"
@@ -263,6 +310,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Sprott, Yellow Cake eye $10B uranium fund tie-up",
+   "link": "https://www.northernminer.com/news/sprott-yellow-cake-eye-10b-uranium-fund/1003903693/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T20:30:35.000Z",
+   "summary": "The Sprott Physical Uranium Trust (TSX: U.U for USD; U.UN for CAD) and Britain’s Yellow Cake (LSE: YCA) are in advanced merger talks that would create...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
@@ -290,6 +346,34 @@
    "image": null,
    "source": "The Northern Miner",
    "region": "North America",
+   "press": false
+  },
+  {
+   "title": "Paramount wins Oregon gold permits in state first",
+   "link": "https://www.mining.com/paramount-wins-oregon-gold-permits-in-state-first/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T20:22:00.000Z",
+   "summary": "Oregon issued final permits Thursday for the proposed $190-million underground gold and silver operation in Malheur County.",
+   "image": null,
+   "source": "MINING.COM",
+   "section": "",
+   "scope": "International",
+   "region": "Global",
+   "provinces": [],
+   "tags": [
+    "Gold",
+    "Silver"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
    "press": false
   },
   {
@@ -374,17 +458,33 @@
    "press": false
   },
   {
-   "title": "Reko Diq attack probe reaches next stage as Pakistan prepares dossier for foreign missions",
-   "link": "https://arynews.tv/pakistan-to-share-reko-diq-attack-dossier-with-foreign-missions",
+   "title": "Magrathea advances US magnesium plant toward construction in Utah",
+   "link": "https://www.mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-18T18:41:18.000Z",
-   "summary": "Reko Diq attack probe reaches next stage as Pakistan prepares dossier for foreign missions",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Chagai.jpg",
-   "source": "ARY News",
+   "date": "2026-12-18T18:54:10.000Z",
+   "summary": "Construction of the Commercial Phase I facility in the Salt Lake City area is scheduled to begin in early 2027.",
+   "image": null,
+   "source": "MINING.COM",
+   "section": "",
+   "scope": "International",
+   "region": "Global",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
    "section": "",
    "scope": "National",
-   "region": "Pakistan",
    "provinces": [
     "Balochistan"
    ],
@@ -398,20 +498,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Reko Diq attack probe reaches next stage as Pakistan prepares dossier for foreign missions",
+   "link": "https://arynews.tv/pakistan-to-share-reko-diq-attack-dossier-with-foreign-missions",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T18:41:18.000Z",
+   "summary": "Reko Diq attack probe reaches next stage as Pakistan prepares dossier for foreign missions",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Chagai.jpg",
+   "source": "ARY News",
+   "region": "Pakistan",
    "press": false
   },
   {
-   "title": "I-80 Gold’s Cove capital cost more than doubles",
-   "link": "https://www.mining.com/i-80-golds-cove-capital-cost-more-than-doubles/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T17:47:00.000Z",
-   "summary": "The new feasibility study puts initial capital at $391 million pushing Cove further back in its development schedule.",
-   "image": null,
-   "source": "MINING.COM",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Gold"
@@ -425,20 +525,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "I-80 Gold’s Cove capital cost more than doubles",
+   "link": "https://www.mining.com/i-80-golds-cove-capital-cost-more-than-doubles/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T17:47:00.000Z",
+   "summary": "The new feasibility study puts initial capital at $391 million pushing Cove further back in its development schedule.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
-   "title": "Sprott, Yellow Cake eye $10 billion uranium fund",
-   "link": "https://www.mining.com/sprott-yellow-cake-eye-10-billion-uranium-fund/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T17:44:05.000Z",
-   "summary": "The deal would increase inventories held by Sprott, already the world’s largest physical uranium holder.",
-   "image": null,
-   "source": "MINING.COM",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Uranium"
@@ -452,20 +552,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Sprott, Yellow Cake eye $10 billion uranium fund",
+   "link": "https://www.mining.com/sprott-yellow-cake-eye-10-billion-uranium-fund/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T17:44:05.000Z",
+   "summary": "The deal would increase inventories held by Sprott, already the world’s largest physical uranium holder.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
-   "title": "Alberta proposes two-year lithium royalty holiday",
-   "link": "https://www.mining.com/alberta-proposes-two-year-lithium-royalty-holiday/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T17:33:14.000Z",
-   "summary": "Alberta is trying to attract capital to turn salty water beneath the Prairies into a commercial source of battery metals.",
-   "image": null,
-   "source": "MINING.COM",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Lithium"
@@ -479,20 +579,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Alberta proposes two-year lithium royalty holiday",
+   "link": "https://www.mining.com/alberta-proposes-two-year-lithium-royalty-holiday/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T17:33:14.000Z",
+   "summary": "Alberta is trying to attract capital to turn salty water beneath the Prairies into a commercial source of battery metals.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
-   "title": "Wheaton’s Gold X2 deal opens door to $500 million stream",
-   "link": "https://www.mining.com/wheatons-gold-x2-deal-opens-door-to-500-million-stream/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T17:10:00.000Z",
-   "summary": "The agreement sets the stage for Wheaton to help finance one of Ontario’s larger undeveloped gold projects.",
-   "image": null,
-   "source": "MINING.COM",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Gold"
@@ -506,6 +606,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Wheaton’s Gold X2 deal opens door to $500 million stream",
+   "link": "https://www.mining.com/wheatons-gold-x2-deal-opens-door-to-500-million-stream/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T17:10:00.000Z",
+   "summary": "The agreement sets the stage for Wheaton to help finance one of Ontario’s larger undeveloped gold projects.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
@@ -539,17 +648,8 @@
    "press": false
   },
   {
-   "title": "London Symposium video: Why startups pick Sudbury",
-   "link": "https://www.northernminer.com/video/london-symposium-video-why-startups-pick-sudbury/1003903701/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T15:30:04.000Z",
-   "summary": "Sudbury, Ont., has an edge over Perth and Santiago for mining technology startups looking for investors and their first customers, says Don Duval, head of...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -561,6 +661,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "London Symposium video: Why startups pick Sudbury",
+   "link": "https://www.northernminer.com/video/london-symposium-video-why-startups-pick-sudbury/1003903701/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T15:30:04.000Z",
+   "summary": "Sudbury, Ont., has an edge over Perth and Santiago for mining technology startups looking for investors and their first customers, says Don Duval, head of...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
@@ -591,17 +700,8 @@
    "press": false
   },
   {
-   "title": "Founders extends Suriname gold discoveries",
-   "link": "https://www.northernminer.com/news/founders-extends-suriname-gold-discoveries/1003903697/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T14:00:08.000Z",
-   "summary": "Founders Metals (TSXV: FDR; US-OTC: FDMIF) has expanded two gold discoveries at its Antino project in southeastern Suriname, adding to the exploration potential beyond its...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [
     "Gold"
@@ -617,20 +717,20 @@
    "exHighlight": "",
    "exCountry": "Unspecified",
    "exRegion": "",
+   "title": "Founders extends Suriname gold discoveries",
+   "link": "https://www.northernminer.com/news/founders-extends-suriname-gold-discoveries/1003903697/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T14:00:08.000Z",
+   "summary": "Founders Metals (TSXV: FDR; US-OTC: FDMIF) has expanded two gold discoveries at its Antino project in southeastern Suriname, adding to the exploration potential beyond its...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
-   "title": "Alberta proposes two-year lithium royalty holiday",
-   "link": "https://www.northernminer.com/news/alberta-proposes-two-year-lithium-royalty-holiday/1003903687/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T13:55:39.000Z",
-   "summary": "Alberta wants to attract lithium producers with a two-year royalty holiday followed by an introductory rate of 1%, well below Saskatchewan’s 3%, before climbing to...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [
     "Lithium"
@@ -644,20 +744,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Alberta proposes two-year lithium royalty holiday",
+   "link": "https://www.northernminer.com/news/alberta-proposes-two-year-lithium-royalty-holiday/1003903687/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T13:55:39.000Z",
+   "summary": "Alberta wants to attract lithium producers with a two-year royalty holiday followed by an introductory rate of 1%, well below Saskatchewan’s 3%, before climbing to...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
-   "title": "Radiation near Congo cobalt mines exceeds legal limits",
-   "link": "https://www.mining.com/radiation-near-congo-cobalt-mines-exceeds-legal-limits/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T13:41:00.000Z",
-   "summary": "A journalistic investigation found that several mines exceeded the allowed annual dose limits.",
-   "image": null,
-   "source": "MINING.COM",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Cobalt"
@@ -671,20 +771,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Radiation near Congo cobalt mines exceeds legal limits",
+   "link": "https://www.mining.com/radiation-near-congo-cobalt-mines-exceeds-legal-limits/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T13:41:00.000Z",
+   "summary": "A journalistic investigation found that several mines exceeded the allowed annual dose limits.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
-   "title": "Sponsored London Symposium video: Bold Ventures plans winter drilling at Traxxin gold project",
-   "link": "https://www.northernminer.com/stock-markets-investing/sponsored-london-symposium-video-bold-ventures-plans-winter-drilling-at-traxxin-gold-project/1003903707/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T13:30:09.000Z",
-   "summary": "Bold Ventures vice-president of exploration Coleman Robertson speaks with Adrian Pocobelli, podcast host at The Northern Miner. This sponsored video is PROMOTED CONTENT paid for...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [
     "Gold"
@@ -698,6 +798,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Sponsored London Symposium video: Bold Ventures plans winter drilling at Traxxin gold project",
+   "link": "https://www.northernminer.com/stock-markets-investing/sponsored-london-symposium-video-bold-ventures-plans-winter-drilling-at-traxxin-gold-project/1003903707/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T13:30:09.000Z",
+   "summary": "Bold Ventures vice-president of exploration Coleman Robertson speaks with Adrian Pocobelli, podcast host at The Northern Miner. This sponsored video is PROMOTED CONTENT paid for...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
@@ -761,17 +870,8 @@
    "press": false
   },
   {
-   "title": "Hitachi Construction Machinery boosts autonomous mining acquiring physical AI company DeepX",
-   "link": "https://im-mining.com/2026/12/18/hitachi-construction-machinery-boosts-autonomous-mining-acquiring-physical-ai-company-deepx/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T11:22:37.000Z",
-   "summary": "Hitachi Construction Machinery - soon to be LANDCROS as of April 2027 - has made fellow Japanese company DeepX, Inc, a developer of AI-powered autonomous driving systems and other technologies for construction machinery, a consolidated...",
-   "image": null,
-   "source": "International Mining",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -783,20 +883,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Hitachi Construction Machinery boosts autonomous mining acquiring physical AI company DeepX",
+   "link": "https://im-mining.com/2026/12/18/hitachi-construction-machinery-boosts-autonomous-mining-acquiring-physical-ai-company-deepx/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T11:22:37.000Z",
+   "summary": "Hitachi Construction Machinery - soon to be LANDCROS as of April 2027 - has made fellow Japanese company DeepX, Inc, a developer of AI-powered autonomous driving systems and other technologies for construction machinery, a consolidated...",
+   "image": null,
+   "source": "International Mining",
+   "region": "Global",
    "press": false
   },
   {
-   "title": "Minerals 260 enlists Zenith Energy to provide hybrid power at Bullabulling gold project",
-   "link": "https://im-mining.com/2026/12/18/minerals-260-enlists-zenith-energy-to-provide-hybrid-power-at-bullabulling-gold-project/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T11:17:36.000Z",
-   "summary": "Minerals 260 Limited has selected Zenith Energy as the preferred power provider for its 100%-owned 6.2 Moz Bullabulling gold project in Western Australia. The Early Works Agreement (EWA) that has been executed with Zenith envisages the...",
-   "image": null,
-   "source": "International Mining",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Gold"
@@ -810,6 +910,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Minerals 260 enlists Zenith Energy to provide hybrid power at Bullabulling gold project",
+   "link": "https://im-mining.com/2026/12/18/minerals-260-enlists-zenith-energy-to-provide-hybrid-power-at-bullabulling-gold-project/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T11:17:36.000Z",
+   "summary": "Minerals 260 Limited has selected Zenith Energy as the preferred power provider for its 100%-owned 6.2 Moz Bullabulling gold project in Western Australia. The Early Works Agreement (EWA) that has been executed with Zenith envisages the...",
+   "image": null,
+   "source": "International Mining",
+   "region": "Global",
    "press": false
   },
   {
@@ -21411,110 +21520,6 @@
    "image": null,
    "source": "The Northern Miner",
    "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "BHP and Lundin approve $8.7B Vicuña as costs climb",
-   "link": "https://www.northernminer.com/news/bhp-and-lundin-approve-8-7b-vicuna-as-costs-climb/1003898652/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T19:50:00.000Z",
-   "summary": "",
-   "image": null,
-   "source": "The Northern Miner",
-   "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Gold"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "BG Gold raises $52.4M in IPO, debuts on TSX",
-   "link": "https://www.northernminer.com/news/bg-gold-raises-52-4m-in-ipo-debuts-on-tsx/1003898635/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T19:45:07.000Z",
-   "summary": "BG Gold (TSX: BGG) has raised $52.4 million (US$36.8 million) in its initial public offering (IPO) to advance its Whale Cove gold project in Nunavut....",
-   "image": null,
-   "source": "The Northern Miner",
-   "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Copper"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Sponsored London Symposium video: FireFly eyes 2029 copper restart at Green Bay",
-   "link": "https://www.northernminer.com/promoted-content/sponsored-london-symposium-video-firefly-eyes-2029-copper-restart-at-green-bay/1003898682/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T19:40:40.000Z",
-   "summary": "FireFly Metals Chief Corporate Development Officer Jessie Liu-Ernsting in conversation with The Northern Miner Podcast host Adrian Pocobelli. This sponsored video is PROMOTED CONTENT paid...",
-   "image": null,
-   "source": "The Northern Miner",
-   "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "National",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "US forces strike Iranian sea drone laying mines in Hormuz",
-   "link": "https://thefrontierpost.com/us-forces-strike-iranian-sea-drone-laying-mines-in-hormuz/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T19:35:17.000Z",
-   "summary": "The US military on Friday said its forces struck an Iranian ‌sea ‌drone attempting ‌to lay mines in the Strait of Hormuz. US ‌Central ‌Command its forces had previously destroyed a sea drone on Nov. 29. \"A US military aircraft destroyed...",
-   "image": null,
-   "source": "The Frontier Post",
-   "region": "Peshawar",
    "press": false
   }
  ]
