@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:19:12.499Z",
+ "updated": "2026-12-19T18:30:12.601Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -60,7 +60,7 @@
    "source": "Mining.com.au",
    "section": "",
    "ok": false,
-   "error": "no items found in feed"
+   "error": "HTTP 502"
   },
   {
    "source": "MINING.COM",
@@ -180,21 +180,21 @@
    "source": "ARY News",
    "section": "",
    "ok": true,
-   "items": 2,
-   "seen": 106
+   "items": 3,
+   "seen": 120
   },
   {
    "source": "Pakistan Observer",
    "section": "",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "seen": 10
   },
   {
    "source": "The Frontier Post",
    "section": "",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "seen": 10
   },
   {
@@ -242,17 +242,33 @@
  ],
  "items": [
   {
-   "title": "Rescuers make final push after deadly India mine blast",
-   "link": "https://thefrontierpost.com/rescuers-make-final-push-after-deadly-india-mine-blast/",
+   "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
+   "link": "https://arynews.tv/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-19T12:48:35.000Z",
-   "summary": "ASANSOL, India (AFP) : Rescue teams will enter the final stages of their search on Saturday, nearly a week after an explosion at an India coal mine killed 42 workers, authorities said. A methane gas explosion at the Chinakuri mine in West...",
-   "image": null,
-   "source": "The Frontier Post",
+   "date": "2026-12-19T15:22:42.000Z",
+   "summary": "Grief and anger mount as death toll rises to 50 in India mine blast",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/India.gif",
+   "source": "ARY News",
+   "section": "",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Explosion / fire",
+   "country": "India",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
    "section": "Safety search",
    "scope": "National",
-   "region": "Peshawar",
    "provinces": [],
    "tags": [
     "Coal"
@@ -266,20 +282,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Rescuers make final push after deadly India mine blast",
+   "link": "https://thefrontierpost.com/rescuers-make-final-push-after-deadly-india-mine-blast/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-19T12:48:35.000Z",
+   "summary": "ASANSOL, India (AFP) : Rescue teams will enter the final stages of their search on Saturday, nearly a week after an explosion at an India coal mine killed 42 workers, authorities said. A methane gas explosion at the Chinakuri mine in West...",
+   "image": null,
+   "source": "The Frontier Post",
+   "region": "Peshawar",
    "press": false
   },
   {
-   "title": "Pakistan to brief foreign missions on Reko Diq attack investigation",
-   "link": "https://pakobserver.net/pakistan-to-brief-foreign-missions-on-reko-diq-attack-investigation/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-19T09:20:16.000Z",
-   "summary": "ISLAMABAD - Pakistan has called on the international community to take practical and coordinated measures against terrorist organisations operating from…",
-   "image": null,
-   "source": "Pakistan Observer",
    "section": "",
    "scope": "National",
-   "region": "Pakistan",
    "provinces": [
     "Balochistan"
    ],
@@ -293,9 +309,33 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Pakistan to brief foreign missions on Reko Diq attack investigation",
+   "link": "https://pakobserver.net/pakistan-to-brief-foreign-missions-on-reko-diq-attack-investigation/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-19T09:20:16.000Z",
+   "summary": "ISLAMABAD - Pakistan has called on the international community to take practical and coordinated measures against terrorist organisations operating from…",
+   "image": null,
+   "source": "Pakistan Observer",
+   "region": "Pakistan",
    "press": false
   },
   {
+   "section": "",
+   "scope": "National",
+   "provinces": [],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Explosion / fire",
+   "country": "India",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
    "title": "Hopes for India coal-mine blast survivors fade as flooding hampers rescue",
    "link": "https://arynews.tv/hopes-for-india-coal-mine-blast-survivors-fade-as-flooding-hampers-rescue",
    "via": "",
@@ -304,9 +344,12 @@
    "summary": "Hopes for India coal-mine blast survivors fade as flooding hampers rescue",
    "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/India-coal-mine-blast.jpg",
    "source": "ARY News",
+   "region": "Pakistan",
+   "press": false
+  },
+  {
    "section": "",
    "scope": "National",
-   "region": "Pakistan",
    "provinces": [],
    "tags": [
     "Coal"
@@ -320,9 +363,6 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
-   "press": false
-  },
-  {
    "title": "Hopes fade for survivors of India coal mine blast with 42 dead",
    "link": "https://www.brecorder.com/news/40454382/hopes-fade-for-survivors-of-india-coal-mine-blast-with-42-dead",
    "via": "",
@@ -331,22 +371,7 @@
    "summary": "ASANSOL: Chances of reaching survivors from a coal mine explosion in eastern India dwindled on Saturday, as rescuers struggled through toxic gases and debris to find more than a dozen workers nearly a week after the blast that has killed...",
    "image": "https://i.brecorder.com/large/2026/12/17102159e41f3d2.webp",
    "source": "Business Recorder",
-   "section": "",
-   "scope": "National",
    "region": "Pakistan",
-   "provinces": [],
-   "tags": [
-    "Coal"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "Explosion / fire",
-   "country": "India",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
    "press": false
   },
   {
@@ -994,6 +1019,58 @@
    "image": null,
    "source": "The Balochistan Post",
    "region": "Balochistan",
+   "press": false
+  },
+  {
+   "title": "Implats to buy Sibanye-Stillwater's 50% stake in Mimosa mine",
+   "link": "https://www.mining-technology.com/news/implats-to-buy-sibanye-stillwaters-50-stake-mimosa/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T12:21:13.000Z",
+   "summary": "South African miner Impala Platinum (Implats) has agreed to acquire Sibanye-Stillwater’s 50% shareholding in Mimosa Investments (Mauritius), which owns the Mimosa platinum group metals (PGM) operation in Zimbabwe.",
+   "image": null,
+   "source": "Mining Technology",
+   "section": "",
+   "scope": "International",
+   "region": "Global",
+   "provinces": [],
+   "tags": [
+    "Platinum"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Viking Mines confirms tungsten mineralisation at Linka Main",
+   "link": "https://www.mining-technology.com/news/viking-mines-tungsten-mineralisation-linka-main/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T12:20:26.000Z",
+   "summary": "Viking Mines has confirmed tungsten mineralisation from drilling at its Linka Tungsten Project in Nevada, US.",
+   "image": null,
+   "source": "Mining Technology",
+   "section": "",
+   "scope": "International",
+   "region": "Global",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
    "press": false
   },
   {
@@ -21430,88 +21507,6 @@
    "image": null,
    "source": "The Frontier Post",
    "region": "Peshawar",
-   "press": false
-  },
-  {
-   "section": "Pakistan",
-   "scope": "National",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "FCC bars retrospective recovery of royalty from cement makers",
-   "link": "https://www.dawn.com/news/2049092/fcc-bars-retrospective-recovery-of-royalty-from-cement-makers",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-05T00:20:43.000Z",
-   "summary": "• Modifies LHC judgement, rules royalty recoverable only from Aug 2, 2024 • Upholds Punjab’s authority to amend mining rules, revise mechanism ISLAMABAD: The Federal Constitutional Court (FCC) on Friday modified a June 16, 2025 Lahore High...",
-   "image": "https://i.dawn.com/large/2026/01/27172603feff84e.webp",
-   "source": "Dawn",
-   "region": "Pakistan",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Copper"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "World's biggest mining companies lose $617 billion in three months as copper joins the rout",
-   "link": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-05T00:08:14.000Z",
-   "summary": "Tudor Jones and Druckenmiller were out of copper stocks before the fall. The miners themselves are still signing off on multibillion-dollar projects, even as three months of selling wipe $617 billion off the industry's 50 biggest names.",
-   "image": null,
-   "source": "MINING.COM",
-   "region": "Global",
-   "press": false
-  },
-  {
-   "section": "Pakistan",
-   "scope": "National",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [
-    "Gold",
-    "Copper"
-   ],
-   "mining": true,
-   "chagaiSecurity": true,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Militants attack Reko Diq project, take several people hostage, including foreigners",
-   "link": "https://www.geo.tv/latest/693902-militants-attack-reko-diq-mining-camp-take-several-people-hostage",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T23:54:09.000Z",
-   "summary": "An undated file photo shows the Reko Diq copper-gold mining project site in Chagai district, Balochistan, Pakistan. &mdash; Tethyan Copper Company/FileGovt condemns dastardly attack, vows to bring perpetrators to justiceSays India-backed...",
-   "image": null,
-   "source": "Geo News",
-   "region": "Pakistan",
    "press": false
   }
  ]
