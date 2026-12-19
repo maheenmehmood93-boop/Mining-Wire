@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:30:12.601Z",
+ "updated": "2026-12-19T22:14:38.178Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -159,7 +159,7 @@
    "source": "Business Recorder",
    "section": "",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "seen": 30
   },
   {
@@ -180,8 +180,8 @@
    "source": "ARY News",
    "section": "",
    "ok": true,
-   "items": 3,
-   "seen": 120
+   "items": 2,
+   "seen": 58
   },
   {
    "source": "Pakistan Observer",
@@ -242,17 +242,8 @@
  ],
  "items": [
   {
-   "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
-   "link": "https://arynews.tv/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-19T15:22:42.000Z",
-   "summary": "Grief and anger mount as death toll rises to 50 in India mine blast",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/India.gif",
-   "source": "ARY News",
    "section": "",
    "scope": "National",
-   "region": "Pakistan",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -264,6 +255,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
+   "link": "https://arynews.tv/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-19T15:22:42.000Z",
+   "summary": "Grief and anger mount as death toll rises to 50 in India mine blast",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/India.gif",
+   "source": "ARY News",
+   "region": "Pakistan",
    "press": false
   },
   {
@@ -1022,17 +1022,8 @@
    "press": false
   },
   {
-   "title": "Implats to buy Sibanye-Stillwater's 50% stake in Mimosa mine",
-   "link": "https://www.mining-technology.com/news/implats-to-buy-sibanye-stillwaters-50-stake-mimosa/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T12:21:13.000Z",
-   "summary": "South African miner Impala Platinum (Implats) has agreed to acquire Sibanye-Stillwater’s 50% shareholding in Mimosa Investments (Mauritius), which owns the Mimosa platinum group metals (PGM) operation in Zimbabwe.",
-   "image": null,
-   "source": "Mining Technology",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Platinum"
@@ -1046,20 +1037,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Implats to buy Sibanye-Stillwater's 50% stake in Mimosa mine",
+   "link": "https://www.mining-technology.com/news/implats-to-buy-sibanye-stillwaters-50-stake-mimosa/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T12:21:13.000Z",
+   "summary": "South African miner Impala Platinum (Implats) has agreed to acquire Sibanye-Stillwater’s 50% shareholding in Mimosa Investments (Mauritius), which owns the Mimosa platinum group metals (PGM) operation in Zimbabwe.",
+   "image": null,
+   "source": "Mining Technology",
+   "region": "Global",
    "press": false
   },
   {
-   "title": "Viking Mines confirms tungsten mineralisation at Linka Main",
-   "link": "https://www.mining-technology.com/news/viking-mines-tungsten-mineralisation-linka-main/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T12:20:26.000Z",
-   "summary": "Viking Mines has confirmed tungsten mineralisation from drilling at its Linka Tungsten Project in Nevada, US.",
-   "image": null,
-   "source": "Mining Technology",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -1071,6 +1062,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Viking Mines confirms tungsten mineralisation at Linka Main",
+   "link": "https://www.mining-technology.com/news/viking-mines-tungsten-mineralisation-linka-main/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T12:20:26.000Z",
+   "summary": "Viking Mines has confirmed tungsten mineralisation from drilling at its Linka Tungsten Project in Nevada, US.",
+   "image": null,
+   "source": "Mining Technology",
+   "region": "Global",
    "press": false
   },
   {
