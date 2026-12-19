@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:37:03.883Z",
+ "updated": "2026-12-19T06:22:25.592Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -32,8 +32,9 @@
   {
    "source": "International Mining",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 12,
+   "seen": 12
   },
   {
    "source": "Mining Weekly",
@@ -59,7 +60,7 @@
    "source": "Mining.com.au",
    "section": "",
    "ok": false,
-   "error": "no items found in feed"
+   "error": "HTTP 502"
   },
   {
    "source": "MINING.COM",
@@ -78,37 +79,32 @@
   {
    "source": "GlobeNewswire",
    "section": "Drill results",
-   "ok": true,
-   "items": 13,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Intersects",
-   "ok": true,
-   "items": 2,
-   "seen": 2
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Mineral resource",
-   "ok": true,
-   "items": 10,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Assay results",
-   "ok": true,
-   "items": 11,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Exploration update",
-   "ok": true,
-   "items": 14,
-   "seen": 19
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "MINING.COM",
@@ -142,7 +138,7 @@
    "source": "The Express Tribune",
    "section": "Pakistan",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "seen": 38
   },
   {
@@ -170,7 +166,7 @@
    "source": "Daily Times",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 10
   },
   {
@@ -185,7 +181,7 @@
    "section": "",
    "ok": true,
    "items": 1,
-   "seen": 69
+   "seen": 78
   },
   {
    "source": "Pakistan Observer",
@@ -219,7 +215,7 @@
    "source": "The Balochistan Post",
    "section": "Balochistan",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "seen": 10
   },
   {
@@ -239,29 +235,30 @@
   {
    "source": "Chitral Times",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 0,
+   "seen": 10
   }
  ],
  "items": [
   {
-   "title": "Op-Ed: Software vs Bootware",
-   "link": "https://www.mining.com/op-ed-software-vs-bootware/",
+   "title": "Another oil tanker hits mine and catches fire in Strait of Hormuz",
+   "link": "https://dailytimes.com.pk/1598712/another-oil-tanker-hits-mine-and-catches-fire-in-strait-of-hormuz/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-18T22:48:30.000Z",
-   "summary": "AI may be able to help define drill targets, but it has its limitations, writes Caspian Tavallali.",
+   "date": "2026-12-19T06:05:31.000Z",
+   "summary": "Maritime tensions escalated sharply in the Strait of Hormuz after another oil tanker struck a naval mine. Following the powerful underwater blast, a massive fire broke out aboard the commercial vessel. Consequently, this latest incident...",
    "image": null,
-   "source": "MINING.COM",
+   "source": "Daily Times",
    "section": "",
-   "scope": "International",
-   "region": "Global",
+   "scope": "National",
+   "region": "Pakistan",
    "provinces": [],
    "tags": [],
    "mining": true,
    "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
+   "safetyType": "Explosion / fire",
+   "country": "Pakistan",
    "exType": "",
    "exMetals": [],
    "exHighlight": "",
@@ -270,17 +267,8 @@
    "press": false
   },
   {
-   "title": "US Department of Energy awards UTEP $2.5 million grant to fund master's in mining",
-   "link": "https://www.mining.com/us-department-of-energy-awards-utep-2-5-million-grant-to-fund-masters-in-mining/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T22:18:35.000Z",
-   "summary": "Launching in the fall of 2027, the new master’s will be geared towards those who already work in the mining field, but do not have a mining degree.",
-   "image": null,
-   "source": "MINING.COM",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -292,6 +280,40 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Op-Ed: Software vs Bootware",
+   "link": "https://www.mining.com/op-ed-software-vs-bootware/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T22:48:30.000Z",
+   "summary": "AI may be able to help define drill targets, but it has its limitations, writes Caspian Tavallali.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "International",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "title": "US Department of Energy awards UTEP $2.5 million grant to fund master's in mining",
+   "link": "https://www.mining.com/us-department-of-energy-awards-utep-2-5-million-grant-to-fund-masters-in-mining/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T22:18:35.000Z",
+   "summary": "Launching in the fall of 2027, the new master’s will be geared towards those who already work in the mining field, but do not have a mining degree.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
@@ -349,17 +371,8 @@
    "press": false
   },
   {
-   "title": "Paramount wins Oregon gold permits in state first",
-   "link": "https://www.mining.com/paramount-wins-oregon-gold-permits-in-state-first/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-18T20:22:00.000Z",
-   "summary": "Oregon issued final permits Thursday for the proposed $190-million underground gold and silver operation in Malheur County.",
-   "image": null,
-   "source": "MINING.COM",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [
     "Gold",
@@ -374,6 +387,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Paramount wins Oregon gold permits in state first",
+   "link": "https://www.mining.com/paramount-wins-oregon-gold-permits-in-state-first/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T20:22:00.000Z",
+   "summary": "Oregon issued final permits Thursday for the proposed $190-million underground gold and silver operation in Malheur County.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
@@ -458,17 +480,35 @@
    "press": false
   },
   {
-   "title": "Magrathea advances US magnesium plant toward construction in Utah",
-   "link": "https://www.mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah/",
+   "title": "Reko Diq probe findings to be shared with embassies",
+   "link": "https://tribune.com.pk/story/2646300/reko-diq-probe-findings-to-be-shared-with-embassies",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-18T18:54:10.000Z",
-   "summary": "Construction of the Commercial Phase I facility in the Salt Lake City area is scheduled to begin in early 2027.",
+   "date": "2026-12-18T19:53:21.000Z",
+   "summary": "FO cautiously welcomes Taliban leader's end-of-jihad remarks",
    "image": null,
-   "source": "MINING.COM",
+   "source": "The Express Tribune",
+   "section": "Pakistan",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -480,6 +520,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Magrathea advances US magnesium plant toward construction in Utah",
+   "link": "https://www.mining.com/magrathea-advances-us-magnesium-plant-toward-construction-in-utah/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-18T18:54:10.000Z",
+   "summary": "Construction of the Commercial Phase I facility in the Salt Lake City area is scheduled to begin in early 2027.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
@@ -21460,63 +21509,6 @@
    "viaUrl": "",
    "date": "2026-12-04T20:05:26.000Z",
    "summary": "Santacruz Silver Mining (TSX: SCZ; Nasdaq: SCZM) agreed to buy Southern Silver Exploration (TSXV: SSV; US-OTC: SSVFF) for about $205 million (US$143 million) in stock,...",
-   "image": null,
-   "source": "The Northern Miner",
-   "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Copper"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Funds cut copper exposure as prices retreat",
-   "link": "https://www.northernminer.com/news/funds-cut-copper-exposure-as-prices-retreat/1003898672/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T20:00:00.000Z",
-   "summary": "Investment funds cut the value of their net bullish copper positions by more than two-thirds over eight weeks as prices retreated, according to an analysis...",
-   "image": null,
-   "source": "The Northern Miner",
-   "region": "North America",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Copper",
-    "Nickel"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "Discovery",
-   "exMetals": [
-    "Copper"
-   ],
-   "exHighlight": "",
-   "exCountry": "United States",
-   "exRegion": "",
-   "title": "Sponsored London Symposium video: Perseverance drills nickel-copper discovery in Michigan",
-   "link": "https://www.northernminer.com/stock-markets-investing/sponsored-london-symposium-video-perseverance-drills-nickel-copper-discovery-in-michigan/1003898680/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-04T19:55:24.000Z",
-   "summary": "Perseverance Metals President John Foulkes in conversation with The Northern Miner Editor-in-Chief Colin McClelland. This sponsored video is PROMOTED CONTENT paid for by Perseverance Metals...",
    "image": null,
    "source": "The Northern Miner",
    "region": "North America",
