@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:28:04.100Z",
+ "updated": "2026-12-20T18:31:51.064Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -139,7 +139,7 @@
    "section": "Pakistan",
    "ok": true,
    "items": 1,
-   "seen": 38
+   "seen": 37
   },
   {
    "source": "The Express Tribune",
@@ -173,7 +173,7 @@
    "source": "Geo News",
    "section": "Pakistan",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 20
   },
   {
@@ -181,7 +181,7 @@
    "section": "",
    "ok": true,
    "items": 2,
-   "seen": 80
+   "seen": 94
   },
   {
    "source": "Pakistan Observer",
@@ -242,17 +242,35 @@
  ],
  "items": [
   {
-   "title": "China taps more copper concentrate from Russia even as total imports fall",
-   "link": "https://www.brecorder.com/news/40454494/china-taps-more-copper-concentrate-from-russia-even-as-total-imports-fall",
+   "title": "Four Pakistanis killed in 'cowardly attack' in Iran's Sistan and Baluchestan: FO",
+   "link": "https://www.geo.tv/latest/695860-four-pakistanis-killed-in-cowardly-attack-in-irans-sistan-and-baluchestan-fo",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-20T10:42:26.000Z",
-   "summary": "China’s imports of copper concentrate from Russia have soared 75.6% for the year to date, partly due to cheap pricing, but total imports have logged a rare fall as copper smelters worldwide compete fiercely for the scarce concentrate....",
-   "image": "https://i.brecorder.com/large/2026/10/051559557897946.webp",
-   "source": "Business Recorder",
-   "section": "",
+   "date": "2026-12-20T17:24:00.000Z",
+   "summary": "Iranian tankers stand in a queue waiting at the Pakistan-Iran border at Taftan, Balochistan, June 18, 2025. &mdash; AFPPakistan seeks consular access to injured nationals: FO.Islamabad calls for probe into deadly attack.Eight Pakistanis...",
+   "image": null,
+   "source": "Geo News",
+   "section": "Pakistan",
    "scope": "National",
    "region": "Pakistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [],
+   "mining": false,
+   "chagaiSecurity": true,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "National",
    "provinces": [],
    "tags": [
     "Copper"
@@ -266,6 +284,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "China taps more copper concentrate from Russia even as total imports fall",
+   "link": "https://www.brecorder.com/news/40454494/china-taps-more-copper-concentrate-from-russia-even-as-total-imports-fall",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-20T10:42:26.000Z",
+   "summary": "China’s imports of copper concentrate from Russia have soared 75.6% for the year to date, partly due to cheap pricing, but total imports have logged a rare fall as copper smelters worldwide compete fiercely for the scarce concentrate....",
+   "image": "https://i.brecorder.com/large/2026/10/051559557897946.webp",
+   "source": "Business Recorder",
+   "region": "Pakistan",
    "press": false
   },
   {
@@ -21479,33 +21506,6 @@
    "image": null,
    "source": "The Balochistan Post",
    "region": "Balochistan",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "National",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": true,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Reko Diq attack: PM calls safe recovery of hostages government’s top priority",
-   "link": "https://arynews.tv/reko-diq-attack-pm-calls-safe-recovery-of-hostages-governments-top-priority",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-05T07:01:02.000Z",
-   "summary": "Reko Diq attack: PM calls safe recovery of hostages government’s top priority",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Shehbaz-Sharif-COPP.jpg",
-   "source": "ARY News",
-   "region": "Pakistan",
    "press": false
   }
  ]
