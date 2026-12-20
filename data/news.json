@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:29:45.978Z",
+ "updated": "2026-12-20T13:28:04.100Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -159,7 +159,7 @@
    "source": "Business Recorder",
    "section": "",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "seen": 30
   },
   {
@@ -181,7 +181,7 @@
    "section": "",
    "ok": true,
    "items": 2,
-   "seen": 68
+   "seen": 80
   },
   {
    "source": "Pakistan Observer",
@@ -194,7 +194,7 @@
    "source": "The Frontier Post",
    "section": "",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "seen": 10
   },
   {
@@ -242,6 +242,48 @@
  ],
  "items": [
   {
+   "title": "China taps more copper concentrate from Russia even as total imports fall",
+   "link": "https://www.brecorder.com/news/40454494/china-taps-more-copper-concentrate-from-russia-even-as-total-imports-fall",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-20T10:42:26.000Z",
+   "summary": "China’s imports of copper concentrate from Russia have soared 75.6% for the year to date, partly due to cheap pricing, but total imports have logged a rare fall as copper smelters worldwide compete fiercely for the scarce concentrate....",
+   "image": "https://i.brecorder.com/large/2026/10/051559557897946.webp",
+   "source": "Business Recorder",
+   "section": "",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [],
+   "tags": [
+    "Copper"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "National",
+   "provinces": [],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Explosion / fire",
+   "country": "India",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
    "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
    "link": "https://www.brecorder.com/news/40454483/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on",
    "via": "",
@@ -250,9 +292,12 @@
    "summary": "ASANSOL: Indian army divers joined rescuers searching for coal miners on Sunday in the last leg of operations, a week after a huge explosion killed 50, with little chance of finding any survivors. The explosion at the mine in the east of...",
    "image": "https://i.brecorder.com/large/2026/12/17102159e41f3d2.webp",
    "source": "Business Recorder",
-   "section": "",
-   "scope": "National",
    "region": "Pakistan",
+   "press": false
+  },
+  {
+   "section": "Safety search",
+   "scope": "National",
    "provinces": [],
    "tags": [
     "Coal"
@@ -266,9 +311,6 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
-   "press": false
-  },
-  {
    "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
    "link": "https://thefrontierpost.com/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on/",
    "via": "",
@@ -277,36 +319,12 @@
    "summary": "ASANSOL, India (Reuters) : By Jatindra Dash and Sahiba Chawdhary ASANSOL, India, ‌Dec 20: Indian army divers joined rescuers searching for coal miners on Sunday in the last leg of operations, a week after a huge explosion killed 50, with...",
    "image": null,
    "source": "The Frontier Post",
-   "section": "Safety search",
-   "scope": "National",
    "region": "Peshawar",
-   "provinces": [],
-   "tags": [
-    "Coal"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "Explosion / fire",
-   "country": "India",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
    "press": false
   },
   {
-   "title": "Baloch Left Out of Mining Decisions, Says Pakistani Scholar",
-   "link": "https://thebalochistanpost.net/2026/12/baloch-left-out-of-mining-decisions-says-pakistani-scholar/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-20T01:32:09.000Z",
-   "summary": "Pakistani physicist and academic Dr Pervez Hoodbhoy has criticised Islamabad for seeking US investment in Balochistan’s mineral resources without consulting the Baloch people. In an interview, Dr Hoodbhoy said Pakistan had given the...",
-   "image": null,
-   "source": "The Balochistan Post",
    "section": "Balochistan",
    "scope": "National",
-   "region": "Balochistan",
    "provinces": [
     "Balochistan"
    ],
@@ -320,6 +338,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Baloch Left Out of Mining Decisions, Says Pakistani Scholar",
+   "link": "https://thebalochistanpost.net/2026/12/baloch-left-out-of-mining-decisions-says-pakistani-scholar/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-20T01:32:09.000Z",
+   "summary": "Pakistani physicist and academic Dr Pervez Hoodbhoy has criticised Islamabad for seeking US investment in Balochistan’s mineral resources without consulting the Baloch people. In an interview, Dr Hoodbhoy said Pakistan had given the...",
+   "image": null,
+   "source": "The Balochistan Post",
+   "region": "Balochistan",
    "press": false
   },
   {
@@ -21477,33 +21504,6 @@
    "date": "2026-12-05T07:01:02.000Z",
    "summary": "Reko Diq attack: PM calls safe recovery of hostages government’s top priority",
    "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Shehbaz-Sharif-COPP.jpg",
-   "source": "ARY News",
-   "region": "Pakistan",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "National",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": true,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Reko Diq attack: Foreign nationals among hostages as security operation underway",
-   "link": "https://arynews.tv/reko-diq-attack-foreign-nationals-among-hostages-as-security-operation-underway",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-05T05:31:52.000Z",
-   "summary": "Reko Diq attack: Foreign nationals among hostages as security operation underway",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Chagai.jpg",
    "source": "ARY News",
    "region": "Pakistan",
    "press": false
