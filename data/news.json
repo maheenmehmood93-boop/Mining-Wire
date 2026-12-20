@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:07:28.257Z",
+ "updated": "2026-12-20T06:29:45.978Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -32,8 +32,9 @@
   {
    "source": "International Mining",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 12,
+   "seen": 12
   },
   {
    "source": "Mining Weekly",
@@ -59,7 +60,7 @@
    "source": "Mining.com.au",
    "section": "",
    "ok": false,
-   "error": "no items found in feed"
+   "error": "HTTP 502"
   },
   {
    "source": "MINING.COM",
@@ -122,20 +123,22 @@
   {
    "source": "Dawn",
    "section": "Pakistan",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 0,
+   "seen": 30
   },
   {
    "source": "Dawn",
    "section": "Business",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 0,
+   "seen": 30
   },
   {
    "source": "The Express Tribune",
    "section": "Pakistan",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "seen": 38
   },
   {
@@ -156,7 +159,7 @@
    "source": "Business Recorder",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 30
   },
   {
@@ -169,15 +172,16 @@
   {
    "source": "Geo News",
    "section": "Pakistan",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 0,
+   "seen": 20
   },
   {
    "source": "ARY News",
    "section": "",
    "ok": true,
    "items": 2,
-   "seen": 59
+   "seen": 68
   },
   {
    "source": "Pakistan Observer",
@@ -189,14 +193,16 @@
   {
    "source": "The Frontier Post",
    "section": "",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "items": 1,
+   "seen": 10
   },
   {
    "source": "The Frontier Post",
    "section": "Chagai search",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "items": 8,
+   "seen": 10
   },
   {
    "source": "Daily Pakistan",
@@ -215,8 +221,9 @@
   {
    "source": "The Frontier Post",
    "section": "Safety search",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "items": 4,
+   "seen": 10
   },
   {
    "source": "Daily Pakistan",
@@ -228,11 +235,93 @@
   {
    "source": "Chitral Times",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 0,
+   "seen": 10
   }
  ],
  "items": [
+  {
+   "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+   "link": "https://www.brecorder.com/news/40454483/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-20T05:17:31.000Z",
+   "summary": "ASANSOL: Indian army divers joined rescuers searching for coal miners on Sunday in the last leg of operations, a week after a huge explosion killed 50, with little chance of finding any survivors. The explosion at the mine in the east of...",
+   "image": "https://i.brecorder.com/large/2026/12/17102159e41f3d2.webp",
+   "source": "Business Recorder",
+   "section": "",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Explosion / fire",
+   "country": "India",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+   "link": "https://thefrontierpost.com/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-20T04:13:27.000Z",
+   "summary": "ASANSOL, India (Reuters) : By Jatindra Dash and Sahiba Chawdhary ASANSOL, India, ‌Dec 20: Indian army divers joined rescuers searching for coal miners on Sunday in the last leg of operations, a week after a huge explosion killed 50, with...",
+   "image": null,
+   "source": "The Frontier Post",
+   "section": "Safety search",
+   "scope": "National",
+   "region": "Peshawar",
+   "provinces": [],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Explosion / fire",
+   "country": "India",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Baloch Left Out of Mining Decisions, Says Pakistani Scholar",
+   "link": "https://thebalochistanpost.net/2026/12/baloch-left-out-of-mining-decisions-says-pakistani-scholar/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-20T01:32:09.000Z",
+   "summary": "Pakistani physicist and academic Dr Pervez Hoodbhoy has criticised Islamabad for seeking US investment in Balochistan’s mineral resources without consulting the Baloch people. In an interview, Dr Hoodbhoy said Pakistan had given the...",
+   "image": null,
+   "source": "The Balochistan Post",
+   "section": "Balochistan",
+   "scope": "National",
+   "region": "Balochistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
   {
    "section": "",
    "scope": "National",
@@ -21417,88 +21506,6 @@
    "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Chagai.jpg",
    "source": "ARY News",
    "region": "Pakistan",
-   "press": false
-  },
-  {
-   "section": "Pakistan",
-   "scope": "National",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": true,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "PM Shehbaz assures Bugti of Centre's full support after attack on Reko Diq camp",
-   "link": "https://tribune.com.pk/story/2644052/pm-shehbaz-assures-bugti-of-centres-full-support-after-attack-on-reko-diq-camp",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-05T05:26:37.000Z",
-   "summary": "Premier praises security forces' bravery for safely recovering 950 from mining project camp in telephone conversation",
-   "image": null,
-   "source": "The Express Tribune",
-   "region": "Pakistan",
-   "press": false
-  },
-  {
-   "section": "Business",
-   "scope": "National",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Aurangzeb wraps up key economic meetings in US",
-   "link": "https://www.dawn.com/news/2049093/aurangzeb-wraps-up-key-economic-meetings-in-us",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-05T02:52:52.000Z",
-   "summary": "• Outlines G-24 chair priorities, discusses climate financing, Borrowers’ Forum with secretariat head • Proposes hosting technical meeting in early February • Highlights energy, critical minerals in talks with Bessent; thanks Washington...",
-   "image": "https://i.dawn.com/large/2026/07/22225449dbe6689.webp",
-   "source": "Dawn",
-   "region": "Pakistan",
-   "press": false
-  },
-  {
-   "section": "Chagai search",
-   "scope": "National",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [
-    "Gold",
-    "Copper"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "Fatality / injury",
-   "country": "Pakistan",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Pakistan says 5 killed as militants attack gold mine in southwest, seize foreign hostages",
-   "link": "https://thefrontierpost.com/militants-take-hostages-at-reko-diq/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-05T02:16:16.000Z",
-   "summary": "F.P. Report ISLAMABAD/QUETTA: Five people, including one security forces personnel, have been killed in a security operation in southwest Pakistan, Balochistan Chief Minister Sarfraz Bugti said on Saturday, hours after militants attacked a...",
-   "image": null,
-   "source": "The Frontier Post",
-   "region": "Peshawar",
    "press": false
   }
  ]
