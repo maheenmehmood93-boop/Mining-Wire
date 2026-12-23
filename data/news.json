@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:30:12.413Z",
+ "updated": "2026-12-23T10:17:21.816Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -32,8 +32,9 @@
   {
    "source": "International Mining",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 12,
+   "seen": 12
   },
   {
    "source": "Mining Weekly",
@@ -59,7 +60,7 @@
    "source": "Mining.com.au",
    "section": "",
    "ok": false,
-   "error": "no items found in feed"
+   "error": "HTTP 502"
   },
   {
    "source": "MINING.COM",
@@ -123,7 +124,7 @@
    "source": "Dawn",
    "section": "Pakistan",
    "ok": true,
-   "items": 2,
+   "items": 0,
    "seen": 30
   },
   {
@@ -137,14 +138,14 @@
    "source": "The Express Tribune",
    "section": "Pakistan",
    "ok": true,
-   "items": 3,
+   "items": 1,
    "seen": 38
   },
   {
    "source": "The Express Tribune",
    "section": "Business",
    "ok": true,
-   "items": 2,
+   "items": 1,
    "seen": 25
   },
   {
@@ -165,14 +166,14 @@
    "source": "Daily Times",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 10
   },
   {
    "source": "Geo News",
    "section": "Pakistan",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "seen": 20
   },
   {
@@ -206,7 +207,7 @@
    "source": "Daily Pakistan",
    "section": "Chagai search",
    "ok": true,
-   "items": 7,
+   "items": 8,
    "seen": 10
   },
   {
@@ -233,23 +234,151 @@
   {
    "source": "Chitral Times",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 0,
+   "seen": 10
   }
  ],
  "items": [
   {
-   "title": "Terrorist attack on Reko Diq project: Minister issues warning to India, Afghanistan",
-   "link": "https://www.brecorder.com/news/40454875/terrorist-attack-on-reko-diq-project-minister-issues-warning-to-india-afghanistan",
+   "title": "Flooded tunnels stall recovery efforts at Indian coal mine",
+   "link": "https://dailytimes.com.pk/1600668/flooded-tunnels-stall-recovery-efforts-at-indian-coal-mine/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-22T23:24:54.000Z",
-   "summary": "ISLAMABAD: Defence Minister Khawaja Asif on Tuesday issued a strong warning to India and Afghanistan, saying Pakistan would not hesitate to exercise its right to retaliate over the terrorist attack on the Reko Diq project, with both...",
-   "image": "https://i.brecorder.com/large/2025/11/692cd5eabd9bf.jpg",
+   "date": "2026-12-23T10:15:11.000Z",
+   "summary": "Recovery operations at an Indian coal mine faced major new setbacks on Wednesday. A team of rescue divers had to retreat from the deeply flooded underground tunnels. Unpredictable underwater conditions made further progress inside the mine...",
+   "image": null,
+   "source": "Daily Times",
+   "section": "",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Flooding",
+   "country": "India",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Hi-View obtains drill permits for three properties in BC",
+   "link": "https://www.mining-technology.com/news/hi-view-drill-permits-three-properties-bc/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-23T07:43:12.000Z",
+   "summary": "Hi-View Resources has been granted two five-year multi-year area-based (MYAB) Mines Act permits from the British Columbia (BC) Ministry of Mining and Critical Minerals.",
+   "image": null,
+   "source": "Mining Technology",
+   "section": "",
+   "scope": "International",
+   "region": "Global",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "China eyes Barrick's 50% Reko Diq Stake after force majeure",
+   "link": "https://en.dailypakistan.com.pk/23-Dec-2026/china-eyes-barricks-50-reko-diq-stake-after-force-majeure",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-23T07:17:54.000Z",
+   "summary": "ISLAMABAD - Pakistan's Reko Diq copper and gold project could face shift in ownership, with Chinese mining companies reportedly exploring acquisition of Canadian giant Barrick Mining Corporation's 50% stake. The reported development could...",
+   "image": null,
+   "source": "Daily Pakistan",
+   "section": "Chagai search",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [
+    "Gold",
+    "Copper"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Copper little changed as AI jitters ease, dollar holds firm",
+   "link": "https://www.brecorder.com/news/40454955/copper-little-changed-as-ai-jitters-ease-dollar-holds-firm",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-23T06:35:40.000Z",
+   "summary": "London copper prices were little changed on Wednesday as concerns over tighter US restrictions on AI chip exports eased, while the dollar hovered near a 21-month high. Three-month copper on the London Metal Exchange edged up 0.15% to...",
+   "image": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg",
    "source": "Business Recorder",
    "section": "",
    "scope": "National",
    "region": "Pakistan",
+   "provinces": [],
+   "tags": [
+    "Copper"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Trump imposes 100% tariff on imports of anthracite coal in US",
+   "link": "https://www.mining-technology.com/news/trump-100-tariff-anthracite-coal/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-23T05:40:13.000Z",
+   "summary": "US President Donald Trump has ordered a 100% ad valorem duty on most anthracite coal imports into the country from 11 January 2027.",
+   "image": null,
+   "source": "Mining Technology",
+   "section": "",
+   "scope": "International",
+   "region": "Global",
+   "provinces": [],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "National",
    "provinces": [
     "Balochistan"
    ],
@@ -263,6 +392,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Terrorist attack on Reko Diq project: Minister issues warning to India, Afghanistan",
+   "link": "https://www.brecorder.com/news/40454875/terrorist-attack-on-reko-diq-project-minister-issues-warning-to-india-afghanistan",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-22T23:24:54.000Z",
+   "summary": "ISLAMABAD: Defence Minister Khawaja Asif on Tuesday issued a strong warning to India and Afghanistan, saying Pakistan would not hesitate to exercise its right to retaliate over the terrorist attack on the Reko Diq project, with both...",
+   "image": "https://i.brecorder.com/large/2025/11/692cd5eabd9bf.jpg",
+   "source": "Business Recorder",
+   "region": "Pakistan",
    "press": false
   },
   {
@@ -293,17 +431,8 @@
    "press": false
   },
   {
-   "title": "Greenland Mines applies to expand Skaergaard exploration ground",
-   "link": "https://www.canadianminingjournal.com/news/greenland-mines-applies-to-expand-skaergaard-exploration-ground/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-22T18:57:50.000Z",
-   "summary": "Greenland Mines (Nasdaq: GRML; FSE: HK6) has announced plans to expand its Skaergaard exploration license, adding over 100 sq. km to the [...]",
-   "image": null,
-   "source": "Canadian Mining Journal",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -315,6 +444,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Greenland Mines applies to expand Skaergaard exploration ground",
+   "link": "https://www.canadianminingjournal.com/news/greenland-mines-applies-to-expand-skaergaard-exploration-ground/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-22T18:57:50.000Z",
+   "summary": "Greenland Mines (Nasdaq: GRML; FSE: HK6) has announced plans to expand its Skaergaard exploration license, adding over 100 sq. km to the [...]",
+   "image": null,
+   "source": "Canadian Mining Journal",
+   "region": "North America",
    "press": false
   },
   {
@@ -345,17 +483,8 @@
    "press": false
   },
   {
-   "title": "McEwen opens Stock Mine, targets tripling gold production",
-   "link": "https://www.canadianminingjournal.com/news/mcewen-opens-stock-mine-targets-tripling-gold-production/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-22T17:20:54.000Z",
-   "summary": "McEwen (NYSE, TSX: MUX) has opened its Stock Mine at the Fox Complex near Timmins, Ontario, with commercial production expected to begin [...]",
-   "image": null,
-   "source": "Canadian Mining Journal",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [
     "Gold"
@@ -369,20 +498,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "McEwen opens Stock Mine, targets tripling gold production",
+   "link": "https://www.canadianminingjournal.com/news/mcewen-opens-stock-mine-targets-tripling-gold-production/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-22T17:20:54.000Z",
+   "summary": "McEwen (NYSE, TSX: MUX) has opened its Stock Mine at the Fox Complex near Timmins, Ontario, with commercial production expected to begin [...]",
+   "image": null,
+   "source": "Canadian Mining Journal",
+   "region": "North America",
    "press": false
   },
   {
-   "title": "Lloyds Metals signs term sheet to revive Panguna copper-gold mine",
-   "link": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-22T17:06:24.000Z",
-   "summary": "The Bougainville project still needs final agreements, feasibility studies, financing and separate regulatory approvals.",
-   "image": null,
-   "source": "Canadian Mining Journal",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [
     "Gold",
@@ -397,6 +526,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Lloyds Metals signs term sheet to revive Panguna copper-gold mine",
+   "link": "https://www.canadianminingjournal.com/news/lloyds-metals-signs-term-sheet-to-revive-panguna-copper-gold-mine/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-22T17:06:24.000Z",
+   "summary": "The Bougainville project still needs final agreements, feasibility studies, financing and separate regulatory approvals.",
+   "image": null,
+   "source": "Canadian Mining Journal",
+   "region": "North America",
    "press": false
   },
   {
@@ -482,17 +620,8 @@
    "press": false
   },
   {
-   "title": "AbraSilver study boosts Diablillos production potential",
-   "link": "https://www.canadianminingjournal.com/news/abrasilver-study-boosts-diablillos-production-potential/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-22T16:46:27.000Z",
-   "summary": "AbraSilver Resource (TSX: ABRA; US-OTC: ABBRF) could significantly increase precious metals output at its main Diablillos project in Argentina by processing lower-grade [...]",
-   "image": null,
-   "source": "Canadian Mining Journal",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -504,6 +633,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "AbraSilver study boosts Diablillos production potential",
+   "link": "https://www.canadianminingjournal.com/news/abrasilver-study-boosts-diablillos-production-potential/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-22T16:46:27.000Z",
+   "summary": "AbraSilver Resource (TSX: ABRA; US-OTC: ABBRF) could significantly increase precious metals output at its main Diablillos project in Argentina by processing lower-grade [...]",
+   "image": null,
+   "source": "Canadian Mining Journal",
+   "region": "North America",
    "press": false
   },
   {
@@ -639,6 +777,21 @@
    "press": false
   },
   {
+   "section": "",
+   "scope": "International",
+   "provinces": [],
+   "tags": [
+    "Gold"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
    "title": "Melkior raises $600K for Quebec, Ontario gold exploration",
    "link": "https://www.canadianminingjournal.com/news/melkior-raises-600k-for-quebec-ontario-gold-exploration/",
    "via": "",
@@ -647,9 +800,12 @@
    "summary": "Melkior Resources (TSXV: MKR; OTCQB: MKRIF) has raised $600,000 (US$418,434) to fund exploration on its Beschefer East and Carscallen projects in Quebec [...]",
    "image": null,
    "source": "Canadian Mining Journal",
+   "region": "North America",
+   "press": false
+  },
+  {
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [
     "Gold"
@@ -663,9 +819,6 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
-   "press": false
-  },
-  {
    "title": "Kinross’ Great Bear could spur a new Red Lake gold boom",
    "link": "https://www.canadianminingjournal.com/news/kinross-great-bear-could-spur-a-new-red-lake-gold-boom/",
    "via": "",
@@ -674,22 +827,7 @@
    "summary": "In the summer of 1925, after months of prospecting in the bush of northwestern Ontario, Lorne Howey and George McNeely spotted gold [...]",
    "image": null,
    "source": "Canadian Mining Journal",
-   "section": "",
-   "scope": "International",
    "region": "North America",
-   "provinces": [],
-   "tags": [
-    "Gold"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
    "press": false
   },
   {
@@ -773,17 +911,8 @@
    "press": false
   },
   {
-   "title": "Handa to succeed Lewins as K92 independent chair",
-   "link": "https://www.canadianminingjournal.com/news/handa-to-succeed-lewins-as-k92-mining-chair/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-22T15:18:34.000Z",
-   "summary": "K92 Mining (TSX: KNT) has announced that Saurabh Handa will become the independent chair of the board of directors, taking over from [...]",
-   "image": null,
-   "source": "Canadian Mining Journal",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -795,6 +924,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Handa to succeed Lewins as K92 independent chair",
+   "link": "https://www.canadianminingjournal.com/news/handa-to-succeed-lewins-as-k92-mining-chair/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-22T15:18:34.000Z",
+   "summary": "K92 Mining (TSX: KNT) has announced that Saurabh Handa will become the independent chair of the board of directors, taking over from [...]",
+   "image": null,
+   "source": "Canadian Mining Journal",
+   "region": "North America",
    "press": false
   },
   {
@@ -21332,135 +21470,6 @@
    "image": null,
    "source": "Mining Weekly",
    "region": "Africa",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Glencore on track to deliver on guidance",
-   "link": "https://www.miningweekly.com/article/glencore-on-track-to-deliver-on-guidance-2026-12-07",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-07T14:13:00.000Z",
-   "summary": "Diversified mining company Glencore is on track to deliver within initial guidance for the third successive year in financial year 2026, Glencore CEO Gary Nagle reported during the London-, Johannesburg- and Sydney Stock Exchange-listed...",
-   "image": null,
-   "source": "Mining Weekly",
-   "region": "Africa",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Invictus Energy, partner to fast-track commercialisation of Zim oil, gas project",
-   "link": "https://www.miningweekly.com/article/invictus-energy-partner-to-fast-track-commercialisation-of-zim-oil-gas-project-2026-12-07",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-07T14:08:00.000Z",
-   "summary": "ASX-listed upstream oil and gas company Invictus Energy has completed a memorandum of understanding (MoU) with commodity trading, mineral processing and industrial infrastructure company Auremin, alongside its 80%-owned Zimbabwean...",
-   "image": null,
-   "source": "Mining Weekly",
-   "region": "Africa",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "DMPR, DBSA form partnership to build South Africa's critical minerals competitiveness",
-   "link": "https://www.miningweekly.com/article/dmpr-dbsa-form-partnership-to-build-south-africas-critical-minerals-competitiveness-2026-12-07",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-07T14:01:00.000Z",
-   "summary": "The Department of Mineral and Petroleum Resources (DMPR) and development finance institution the Development Bank of Southern Africa (DBSA) have formed a partnership to advance South Africa’s critical minerals and metals strategy. The aim...",
-   "image": null,
-   "source": "Mining Weekly",
-   "region": "Africa",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Gold"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Barrick’s $8 billion gold dream faces a $136 million final chapter",
-   "link": "https://www.mining.com/barricks-8b-south-america-gold-dream-faces-a-136m-final-chapter/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-07T13:33:00.000Z",
-   "summary": "Chilean authorities have backed an 11-year restoration programme focused on recovering natural water flows in the Andean region.",
-   "image": null,
-   "source": "MINING.COM",
-   "region": "Global",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "National",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": true,
-   "safetyType": "Fatality / injury",
-   "country": "Australia",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "PM stands with Australia, South Africa after Reko Diq attack",
-   "link": "https://dailytimes.com.pk/1592624/pm-stands-with-australia-south-africa-after-reko-diq-attack/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-07T13:32:59.000Z",
-   "summary": "Prime Minister Shehbaz Sharif visited Australian and South African diplomatic missions in Islamabad on Monday. He expressed condolences over the deaths of three foreign nationals in the Reko Diq terrorist attack. The victims included one...",
-   "image": null,
-   "source": "Daily Times",
-   "region": "Pakistan",
    "press": false
   }
  ]
