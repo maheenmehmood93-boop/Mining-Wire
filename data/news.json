@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:31:39.254Z",
+ "updated": "2026-12-25T06:16:45.702Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -131,7 +131,7 @@
    "source": "Dawn",
    "section": "Business",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "seen": 30
   },
   {
@@ -166,7 +166,7 @@
    "source": "Daily Times",
    "section": "",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "seen": 10
   },
   {
@@ -241,17 +241,35 @@
  ],
  "items": [
   {
-   "title": "Sikh Activists Protest Outside Indian Missions in London and Toronto Over Reko Diq Attack",
-   "link": "https://dailytimes.com.pk/1601366/sikh-activists-protest-outside-indian-missions-in-london-and-toronto-over-reko-diq-attack/",
+   "title": "Shanghai copper set to end week higher on supply worries",
+   "link": "https://www.brecorder.com/news/40455286/shanghai-copper-set-to-end-week-higher-on-supply-worries",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-24T21:01:21.000Z",
-   "summary": "Sikh activists staged protests outside Indian diplomatic missions in London and Toronto, accusing the Indian government of targeting Canadian interests following a deadly attack on the Reko Diq mining project in Pakistan’s southwestern...",
-   "image": null,
-   "source": "Daily Times",
+   "date": "2026-12-25T05:46:30.000Z",
+   "summary": "Shanghai copper rose on Friday and was set for a weekly gain, as an extended production halt at a Chilean mine fuelled supply concerns, while near-term backwardation widened. The most-traded copper contract on the Shanghai Futures Exchange...",
+   "image": "https://i.brecorder.com/large/2024/10/670eeaea512cc.jpg",
+   "source": "Business Recorder",
    "section": "",
    "scope": "National",
    "region": "Pakistan",
+   "provinces": [],
+   "tags": [
+    "Copper"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "National",
    "provinces": [
     "Balochistan"
    ],
@@ -265,20 +283,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Sikh Activists Protest Outside Indian Missions in London and Toronto Over Reko Diq Attack",
+   "link": "https://dailytimes.com.pk/1601366/sikh-activists-protest-outside-indian-missions-in-london-and-toronto-over-reko-diq-attack/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-24T21:01:21.000Z",
+   "summary": "Sikh activists staged protests outside Indian diplomatic missions in London and Toronto, accusing the Indian government of targeting Canadian interests following a deadly attack on the Reko Diq mining project in Pakistan’s southwestern...",
+   "image": null,
+   "source": "Daily Times",
+   "region": "Pakistan",
    "press": false
   },
   {
-   "title": "CiDi delivers first autonomous underground drill jumbo units",
-   "link": "https://im-mining.com/2026/12/24/cidi-delivers-first-autonomous-underground-drill-jumbo-units/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-24T19:57:00.000Z",
-   "summary": "Recently, the first units of CiDi's CT17-1S unmanned drill jumbo were delivered to customers. This is a key step for CiDi in extending its mine intelligence capabilities from open-pit transportation to underground tunnelling operations,...",
-   "image": null,
-   "source": "International Mining",
    "section": "",
    "scope": "International",
-   "region": "Global",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -290,6 +308,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "CiDi delivers first autonomous underground drill jumbo units",
+   "link": "https://im-mining.com/2026/12/24/cidi-delivers-first-autonomous-underground-drill-jumbo-units/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-24T19:57:00.000Z",
+   "summary": "Recently, the first units of CiDi's CT17-1S unmanned drill jumbo were delivered to customers. This is a key step for CiDi in extending its mine intelligence capabilities from open-pit transportation to underground tunnelling operations,...",
+   "image": null,
+   "source": "International Mining",
+   "region": "Global",
    "press": false
   },
   {
@@ -21440,33 +21467,6 @@
    "viaUrl": "",
    "date": "2026-12-08T06:45:00.000Z",
    "summary": "An Australian Aboriginal group on Tuesday urged investors to reconsider their support for iron-ore major Fortescue after its chairperson, Andrew Forrest, dismissed their concerns over cultural harm from water use. The Yindjibarndi Ngurra...",
-   "image": null,
-   "source": "Mining Weekly",
-   "region": "Africa",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Rare earths"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Australia sues four China-linked investors over stake in rare earths miner Northern Minerals",
-   "link": "https://www.miningweekly.com/article/australia-sues-four-china-linked-investors-over-stake-in-rare-earths-miner-northern-minerals-2026-12-08",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-08T06:40:00.000Z",
-   "summary": "Australia said on Tuesday it had filed a lawsuit against four China-linked investors in Northern Minerals, alleging they breached foreign investment laws by not complying with orders to divest their stakes in the rare earths miner. The...",
    "image": null,
    "source": "Mining Weekly",
    "region": "Africa",
