@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:18:41.328Z",
+ "updated": "2026-12-26T18:55:17.407Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -166,7 +166,7 @@
    "source": "Daily Times",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 10
   },
   {
@@ -241,17 +241,35 @@
  ],
  "items": [
   {
-   "title": "Demand for Kandahar’s golden raisins grows in Indian markets",
-   "link": "https://thefrontierpost.com/demand-for-kandahars-golden-raisins-grows-in-indian-markets/",
+   "title": "Illegal coal mine explosion kills eight in India",
+   "link": "https://dailytimes.com.pk/1602188/illegal-coal-mine-explosion-kills-eight-in-india/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-26T13:14:45.000Z",
-   "summary": "KANDAHAR (TOLONews): Officials at the Kandahar Chamber of Mines and Industries say demand for Kandahar’s golden raisins, locally known as Abjosh, has increased in foreign markets, particularly in India. According to the officials, around...",
+   "date": "2026-12-26T14:40:48.000Z",
+   "summary": "An explosion at an illegal coal mine in northeastern India has killed eight workers. The incident occurred in Meghalaya state, raising fresh concerns about dangerous mining practices. Authorities are investigating whether additional...",
    "image": null,
-   "source": "The Frontier Post",
+   "source": "Daily Times",
    "section": "",
    "scope": "National",
-   "region": "Peshawar",
+   "region": "Pakistan",
+   "provinces": [],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Explosion / fire",
+   "country": "India",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "National",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -263,6 +281,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Demand for Kandahar’s golden raisins grows in Indian markets",
+   "link": "https://thefrontierpost.com/demand-for-kandahars-golden-raisins-grows-in-indian-markets/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-26T13:14:45.000Z",
+   "summary": "KANDAHAR (TOLONews): Officials at the Kandahar Chamber of Mines and Industries say demand for Kandahar’s golden raisins, locally known as Abjosh, has increased in foreign markets, particularly in India. According to the officials, around...",
+   "image": null,
+   "source": "The Frontier Post",
+   "region": "Peshawar",
    "press": false
   },
   {
@@ -21444,33 +21471,6 @@
    "viaUrl": "",
    "date": "2026-12-08T07:12:00.000Z",
    "summary": "Prime Minister Mark Carney said in a video released on December 3 that Canada won’t meet the country's past environment goals as he introduced his new plan to invest in clean power and double the economy’s energy efficiency. “The truth is...",
-   "image": null,
-   "source": "Mining Weekly",
-   "region": "Africa",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Coal"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "China Nov coal imports fall 9% as buyers hold out for lower prices",
-   "link": "https://www.miningweekly.com/article/china-nov-coal-imports-fall-9-as-buyers-hold-out-for-lower-prices-2026-12-08",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-08T07:09:00.000Z",
-   "summary": "Coal imports by China, the world's largest buyer of the fuel, fell 9% from a year earlier in November, customs data showed on Tuesday, as buyers relied on stockpiles while holding out for lower prices. Coal imports were 40.27-million...",
    "image": null,
    "source": "Mining Weekly",
    "region": "Africa",
