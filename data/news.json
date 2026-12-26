@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:55:17.286Z",
+ "updated": "2026-12-26T00:09:50.169Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -192,16 +192,14 @@
   {
    "source": "The Frontier Post",
    "section": "",
-   "ok": true,
-   "items": 0,
-   "seen": 10
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "source": "The Frontier Post",
    "section": "Chagai search",
-   "ok": true,
-   "items": 9,
-   "seen": 10
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "source": "Daily Pakistan",
@@ -220,9 +218,8 @@
   {
    "source": "The Frontier Post",
    "section": "Safety search",
-   "ok": true,
-   "items": 5,
-   "seen": 10
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "source": "Daily Pakistan",
@@ -241,17 +238,8 @@
  ],
  "items": [
   {
-   "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
-   "link": "https://www.brecorder.com/news/40455314/at-least-five-workers-killed-in-coal-mine-explosion-in-indias-meghalaya-local-media-reported",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-25T16:24:35.000Z",
-   "summary": "At least five workers were killed and several others were feared to be trapped after an explosion at an illegal coal mine in India’s northeastern state of Meghalaya, local media reported on Friday, citing police and district officials. The...",
-   "image": "https://i.brecorder.com/large/2026/12/17102159e41f3d2.webp",
-   "source": "Business Recorder",
    "section": "",
    "scope": "National",
-   "region": "Pakistan",
    "provinces": [],
    "tags": [
     "Coal"
@@ -265,6 +253,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
+   "link": "https://www.brecorder.com/news/40455314/at-least-five-workers-killed-in-coal-mine-explosion-in-indias-meghalaya-local-media-reported",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-25T16:24:35.000Z",
+   "summary": "At least five workers were killed and several others were feared to be trapped after an explosion at an illegal coal mine in India’s northeastern state of Meghalaya, local media reported on Friday, citing police and district officials. The...",
+   "image": "https://i.brecorder.com/large/2026/12/17102159e41f3d2.webp",
+   "source": "Business Recorder",
+   "region": "Pakistan",
    "press": false
   },
   {
@@ -295,17 +292,8 @@
    "press": false
   },
   {
-   "title": "Opinion: Reko Diq exposes limits of mineral wealth",
-   "link": "https://www.northernminer.com/politics/opinion-reko-diq-exposes-limits-of-mineral-wealth/1003903900/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-25T13:00:04.000Z",
-   "summary": "Reko Diq has yet to ship its first commercial tonne of copper, but it already illustrates one of the mining industry's greatest challenges: turning growing...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [
     "Balochistan"
    ],
@@ -321,6 +309,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Opinion: Reko Diq exposes limits of mineral wealth",
+   "link": "https://www.northernminer.com/politics/opinion-reko-diq-exposes-limits-of-mineral-wealth/1003903900/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-25T13:00:04.000Z",
+   "summary": "Reko Diq has yet to ship its first commercial tonne of copper, but it already illustrates one of the mining industry's greatest challenges: turning growing...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
@@ -538,17 +535,8 @@
    "press": false
   },
   {
-   "title": "Podcast: Agnico Eagle Mines' Sean Boyd receives Northern Miner Lifetime Achievement Award",
-   "link": "https://www.northernminer.com/news/podcast-agnico-eagle-mines-sean-boyd-receives-northern-miner-lifetime-achievement-award/1003903824/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-24T15:39:43.000Z",
-   "summary": "This week’s episode features Agnico Eagle Mines chair Sean Boyd in conversation with Northern Miner Group president Anthony Vaccaro at The Northern Miner’s International Metals...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -560,6 +548,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Podcast: Agnico Eagle Mines' Sean Boyd receives Northern Miner Lifetime Achievement Award",
+   "link": "https://www.northernminer.com/news/podcast-agnico-eagle-mines-sean-boyd-receives-northern-miner-lifetime-achievement-award/1003903824/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-24T15:39:43.000Z",
+   "summary": "This week’s episode features Agnico Eagle Mines chair Sean Boyd in conversation with Northern Miner Group president Anthony Vaccaro at The Northern Miner’s International Metals...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
