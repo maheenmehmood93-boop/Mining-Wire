@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:04:45.108Z",
+ "updated": "2026-12-26T13:18:41.328Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -193,7 +193,7 @@
    "source": "The Frontier Post",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 10
   },
   {
@@ -240,6 +240,31 @@
   }
  ],
  "items": [
+  {
+   "title": "Demand for Kandahar’s golden raisins grows in Indian markets",
+   "link": "https://thefrontierpost.com/demand-for-kandahars-golden-raisins-grows-in-indian-markets/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-26T13:14:45.000Z",
+   "summary": "KANDAHAR (TOLONews): Officials at the Kandahar Chamber of Mines and Industries say demand for Kandahar’s golden raisins, locally known as Abjosh, has increased in foreign markets, particularly in India. According to the officials, around...",
+   "image": null,
+   "source": "The Frontier Post",
+   "section": "",
+   "scope": "National",
+   "region": "Peshawar",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
   {
    "section": "",
    "scope": "National",
@@ -21449,31 +21474,6 @@
    "image": null,
    "source": "Mining Weekly",
    "region": "Africa",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Can better fatigue management help mining workers get home safely?",
-   "link": "https://www.mining-technology.com/analysis/can-better-fatigue-management-help-mining-workers-get-home-safely/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-08T07:00:00.000Z",
-   "summary": "new tools are targeting fatigue, but lasting improvements depend on workplace culture and trust. Scarlett Evans reports.",
-   "image": null,
-   "source": "Mining Technology",
-   "region": "Global",
    "press": false
   }
  ]
