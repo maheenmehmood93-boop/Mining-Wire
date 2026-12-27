@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:39:12.004Z",
+ "updated": "2026-12-27T10:26:52.114Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -32,9 +32,8 @@
   {
    "source": "International Mining",
    "section": "",
-   "ok": true,
-   "items": 12,
-   "seen": 12
+   "ok": false,
+   "error": "HTTP 415"
   },
   {
    "source": "Mining Weekly",
@@ -60,7 +59,7 @@
    "source": "Mining.com.au",
    "section": "",
    "ok": false,
-   "error": "HTTP 502"
+   "error": "no items found in feed"
   },
   {
    "source": "MINING.COM",
@@ -79,32 +78,37 @@
   {
    "source": "GlobeNewswire",
    "section": "Drill results",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 13,
+   "seen": 20
   },
   {
    "source": "GlobeNewswire",
    "section": "Intersects",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 2,
+   "seen": 2
   },
   {
    "source": "GlobeNewswire",
    "section": "Mineral resource",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 10,
+   "seen": 20
   },
   {
    "source": "GlobeNewswire",
    "section": "Assay results",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 12,
+   "seen": 20
   },
   {
    "source": "GlobeNewswire",
    "section": "Exploration update",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 14,
+   "seen": 19
   },
   {
    "source": "MINING.COM",
@@ -152,21 +156,21 @@
    "source": "The Express Tribune",
    "section": "Balochistan",
    "ok": true,
-   "items": 2,
+   "items": 3,
    "seen": 19
   },
   {
    "source": "Business Recorder",
    "section": "",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "seen": 30
   },
   {
    "source": "Daily Times",
    "section": "",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "seen": 10
   },
   {
@@ -192,22 +196,20 @@
   {
    "source": "The Frontier Post",
    "section": "",
-   "ok": true,
-   "items": 0,
-   "seen": 10
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "source": "The Frontier Post",
    "section": "Chagai search",
-   "ok": true,
-   "items": 9,
-   "seen": 10
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "source": "Daily Pakistan",
    "section": "Chagai search",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "seen": 10
   },
   {
@@ -220,9 +222,8 @@
   {
    "source": "The Frontier Post",
    "section": "Safety search",
-   "ok": true,
-   "items": 5,
-   "seen": 10
+   "ok": false,
+   "error": "The operation was aborted due to timeout"
   },
   {
    "source": "Daily Pakistan",
@@ -234,24 +235,14 @@
   {
    "source": "Chitral Times",
    "section": "",
-   "ok": true,
-   "items": 0,
-   "seen": 10
+   "ok": false,
+   "error": "HTTP 415"
   }
  ],
  "items": [
   {
-   "title": "Balochistan: 91 Coal Miners Killed, 15 Injured in 2026",
-   "link": "https://thebalochistanpost.net/2026/12/balochistan-91-coal-miners-killed-15-injured-in-2026/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-26T23:46:56.000Z",
-   "summary": "At least 91 coal miners were killed and 15 others injured in 43 mining accidents across Balochistan in 2026, according to figures released by the Mines and Minerals Department. The latest figures bring the total number of miners killed in...",
-   "image": null,
-   "source": "The Balochistan Post",
    "section": "Balochistan",
    "scope": "National",
-   "region": "Balochistan",
    "provinces": [
     "Balochistan"
    ],
@@ -267,20 +258,47 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Balochistan: 91 Coal Miners Killed, 15 Injured in 2026",
+   "link": "https://thebalochistanpost.net/2026/12/balochistan-91-coal-miners-killed-15-injured-in-2026/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-26T23:46:56.000Z",
+   "summary": "At least 91 coal miners were killed and 15 others injured in 43 mining accidents across Balochistan in 2026, according to figures released by the Mines and Minerals Department. The latest figures bring the total number of miners killed in...",
+   "image": null,
+   "source": "The Balochistan Post",
+   "region": "Balochistan",
    "press": false
   },
   {
-   "title": "Iran says four tankers caught fire after hitting mines",
-   "link": "https://dailytimes.com.pk/1602405/iran-says-four-tankers-caught-fire-after-hitting-mines/",
+   "title": "91 killed in Balochistan mine accidents in 2026",
+   "link": "https://tribune.com.pk/story/2647623/91-killed-in-balochistan-mine-accidents-in-2026",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-26T23:23:02.000Z",
-   "summary": "Iran's military said four tankers caught fire after hitting mines near the Strait of Hormuz on Saturday while trying to cross through channels not authorised by Iran, Iranian state television reported. Reuters could not immediately verify...",
+   "date": "2026-12-26T23:27:39.000Z",
+   "summary": "Official figures show 301 miners died in 136 accidents over four years; 438 mines closed during the period",
    "image": null,
-   "source": "Daily Times",
-   "section": "",
+   "source": "The Express Tribune",
+   "section": "Balochistan",
    "scope": "National",
    "region": "Pakistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Fatality / injury",
+   "country": "Pakistan",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "National",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -292,6 +310,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Iran says four tankers caught fire after hitting mines",
+   "link": "https://dailytimes.com.pk/1602405/iran-says-four-tankers-caught-fire-after-hitting-mines/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-26T23:23:02.000Z",
+   "summary": "Iran's military said four tankers caught fire after hitting mines near the Strait of Hormuz on Saturday while trying to cross through channels not authorised by Iran, Iranian state television reported. Reuters could not immediately verify...",
+   "image": null,
+   "source": "Daily Times",
+   "region": "Pakistan",
    "press": false
   },
   {
@@ -21451,33 +21478,6 @@
    "image": null,
    "source": "Mining Technology",
    "region": "Global",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "National",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": true,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "PM assures Australia, South Africa of justice for Reko Diq attack victims",
-   "link": "https://arynews.tv/pm-assures-australia-south-africa-of-justice-for-reko-diq-attack-victims",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-08T07:45:43.000Z",
-   "summary": "PM assures Australia, South Africa of justice for Reko Diq attack victims",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/shane-hudson.jpg",
-   "source": "ARY News",
-   "region": "Pakistan",
    "press": false
   }
  ]
