@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:49:57.566Z",
+ "updated": "2026-12-27T02:39:12.004Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -166,7 +166,7 @@
    "source": "Daily Times",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 10
   },
   {
@@ -214,7 +214,7 @@
    "source": "The Balochistan Post",
    "section": "Balochistan",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 10
   },
   {
@@ -241,17 +241,62 @@
  ],
  "items": [
   {
-   "title": "Illegal coal mine blast kills eight in India",
-   "link": "https://www.brecorder.com/news/40455467/illegal-coal-mine-blast-kills-eight-in-india",
+   "title": "Balochistan: 91 Coal Miners Killed, 15 Injured in 2026",
+   "link": "https://thebalochistanpost.net/2026/12/balochistan-91-coal-miners-killed-15-injured-in-2026/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-26T21:08:36.000Z",
-   "summary": "NEW DELHI, (India): An explosion at an illegal coal mine in northeastern India killed at least eight workers, media reports said Saturday, the second mining disaster in the country in two weeks. The blast occurred Thursday at a so-called...",
-   "image": "https://i.brecorder.com/large/2025/11/691e2aed9b20b.jpg",
-   "source": "Business Recorder",
+   "date": "2026-12-26T23:46:56.000Z",
+   "summary": "At least 91 coal miners were killed and 15 others injured in 43 mining accidents across Balochistan in 2026, according to figures released by the Mines and Minerals Department. The latest figures bring the total number of miners killed in...",
+   "image": null,
+   "source": "The Balochistan Post",
+   "section": "Balochistan",
+   "scope": "National",
+   "region": "Balochistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [
+    "Coal"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Fatality / injury",
+   "country": "Pakistan",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "Iran says four tankers caught fire after hitting mines",
+   "link": "https://dailytimes.com.pk/1602405/iran-says-four-tankers-caught-fire-after-hitting-mines/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-26T23:23:02.000Z",
+   "summary": "Iran's military said four tankers caught fire after hitting mines near the Strait of Hormuz on Saturday while trying to cross through channels not authorised by Iran, Iranian state television reported. Reuters could not immediately verify...",
+   "image": null,
+   "source": "Daily Times",
    "section": "",
    "scope": "National",
    "region": "Pakistan",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "Explosion / fire",
+   "country": "Iran",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "National",
    "provinces": [],
    "tags": [
     "Coal"
@@ -265,6 +310,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Illegal coal mine blast kills eight in India",
+   "link": "https://www.brecorder.com/news/40455467/illegal-coal-mine-blast-kills-eight-in-india",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-26T21:08:36.000Z",
+   "summary": "NEW DELHI, (India): An explosion at an illegal coal mine in northeastern India killed at least eight workers, media reports said Saturday, the second mining disaster in the country in two weeks. The blast occurred Thursday at a so-called...",
+   "image": "https://i.brecorder.com/large/2025/11/691e2aed9b20b.jpg",
+   "source": "Business Recorder",
+   "region": "Pakistan",
    "press": false
   },
   {
@@ -21424,58 +21478,6 @@
    "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/shane-hudson.jpg",
    "source": "ARY News",
    "region": "Pakistan",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "B2Gold on the hunt for new COO amid other leadership transitions",
-   "link": "https://www.miningweekly.com/article/b2gold-on-the-hunt-for-new-coo-amid-other-leadership-transitions-2026-12-08",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-08T07:39:00.000Z",
-   "summary": "TSX- and NYSE-listed B2Gold has announced several senior leadership changes and appointments as part of its ongoing succession planning process as senior VP and COO Bill Lytle, senior VP for exploration Victor King and founding executive...",
-   "image": null,
-   "source": "Mining Weekly",
-   "region": "Africa",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Coal"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Australia's plan to scrap VNI West power link risks slower coal exit, says CBA",
-   "link": "https://www.miningweekly.com/article/australias-plan-to-scrap-vni-west-power-link-risks-slower-coal-exit-says-cba-2026-12-08",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-08T07:16:00.000Z",
-   "summary": "The planned cancellation of a A$7.8-billion ($5.1-billion) transmission line intended to boost the power connection between Australia’s two most populous states and share renewable generation risks delaying the retirement of a major...",
-   "image": null,
-   "source": "Mining Weekly",
-   "region": "Africa",
    "press": false
   }
  ]
