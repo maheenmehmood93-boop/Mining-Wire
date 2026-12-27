@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:26:52.114Z",
+ "updated": "2026-12-27T17:24:54.537Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -33,7 +33,7 @@
    "source": "International Mining",
    "section": "",
    "ok": false,
-   "error": "HTTP 415"
+   "error": "The operation was aborted due to timeout"
   },
   {
    "source": "Mining Weekly",
@@ -59,7 +59,7 @@
    "source": "Mining.com.au",
    "section": "",
    "ok": false,
-   "error": "no items found in feed"
+   "error": "HTTP 502"
   },
   {
    "source": "MINING.COM",
@@ -78,37 +78,32 @@
   {
    "source": "GlobeNewswire",
    "section": "Drill results",
-   "ok": true,
-   "items": 13,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Intersects",
-   "ok": true,
-   "items": 2,
-   "seen": 2
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Mineral resource",
-   "ok": true,
-   "items": 10,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Assay results",
-   "ok": true,
-   "items": 12,
-   "seen": 20
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "GlobeNewswire",
    "section": "Exploration update",
-   "ok": true,
-   "items": 14,
-   "seen": 19
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "MINING.COM",
@@ -196,14 +191,16 @@
   {
    "source": "The Frontier Post",
    "section": "",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "items": 0,
+   "seen": 10
   },
   {
    "source": "The Frontier Post",
    "section": "Chagai search",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "items": 9,
+   "seen": 10
   },
   {
    "source": "Daily Pakistan",
@@ -222,8 +219,9 @@
   {
    "source": "The Frontier Post",
    "section": "Safety search",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "items": 3,
+   "seen": 10
   },
   {
    "source": "Daily Pakistan",
@@ -235,8 +233,9 @@
   {
    "source": "Chitral Times",
    "section": "",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "items": 0,
+   "seen": 10
   }
  ],
  "items": [
@@ -270,17 +269,8 @@
    "press": false
   },
   {
-   "title": "91 killed in Balochistan mine accidents in 2026",
-   "link": "https://tribune.com.pk/story/2647623/91-killed-in-balochistan-mine-accidents-in-2026",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-26T23:27:39.000Z",
-   "summary": "Official figures show 301 miners died in 136 accidents over four years; 438 mines closed during the period",
-   "image": null,
-   "source": "The Express Tribune",
    "section": "Balochistan",
    "scope": "National",
-   "region": "Pakistan",
    "provinces": [
     "Balochistan"
    ],
@@ -294,6 +284,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "91 killed in Balochistan mine accidents in 2026",
+   "link": "https://tribune.com.pk/story/2647623/91-killed-in-balochistan-mine-accidents-in-2026",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-26T23:27:39.000Z",
+   "summary": "Official figures show 301 miners died in 136 accidents over four years; 438 mines closed during the period",
+   "image": null,
+   "source": "The Express Tribune",
+   "region": "Pakistan",
    "press": false
   },
   {
