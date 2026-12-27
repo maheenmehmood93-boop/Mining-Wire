@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:24:54.537Z",
+ "updated": "2026-12-27T22:23:57.053Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -32,8 +32,9 @@
   {
    "source": "International Mining",
    "section": "",
-   "ok": false,
-   "error": "The operation was aborted due to timeout"
+   "ok": true,
+   "items": 12,
+   "seen": 12
   },
   {
    "source": "Mining Weekly",
@@ -213,7 +214,7 @@
    "source": "The Balochistan Post",
    "section": "Balochistan",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "seen": 10
   },
   {
@@ -239,6 +240,33 @@
   }
  ],
  "items": [
+  {
+   "title": "Baloch Movement No Indian or Afghan Proxy, Says BLF Chief",
+   "link": "https://thebalochistanpost.net/2026/12/baloch-movement-no-indian-or-afghan-proxy-says-blf-chief/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-27T21:33:43.000Z",
+   "summary": "Balochistan Liberation Front (BLF) chief Dr Allah Nazar Baloch on Sunday rejected Islamabad’s portrayal of the Baloch independence movement as a proxy for India and Afghanistan and accused Pakistan of using the Reko Diq attack as a pretext...",
+   "image": null,
+   "source": "The Balochistan Post",
+   "section": "Balochistan",
+   "scope": "National",
+   "region": "Balochistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": true,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
   {
    "section": "Balochistan",
    "scope": "National",
@@ -21446,34 +21474,6 @@
    "viaUrl": "",
    "date": "2026-12-08T08:36:05.000Z",
    "summary": "Munich-based extraction technology company Hades has signed a memorandum of understanding (MoU) with Ukraine's state-owned uranium producer SkhidGZK to jointly pursue the development of uranium deposits in Ukraine.",
-   "image": null,
-   "source": "Mining Technology",
-   "region": "Global",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Gold",
-    "Copper"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Eldorado Gold begins shipments of Skouries concentrate to Bulgaria",
-   "link": "https://www.mining-technology.com/news/eldorado-skouries-concentrate-shipments-bulgaria/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-08T08:34:00.000Z",
-   "summary": "Eldorado Gold has begun shipping copper-gold concentrate from its Skouries mine in northern Greece to a smelter in Bulgaria.",
    "image": null,
    "source": "Mining Technology",
    "region": "Global",
