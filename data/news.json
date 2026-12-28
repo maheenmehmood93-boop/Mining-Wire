@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:23:57.053Z",
+ "updated": "2026-12-28T02:53:14.006Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -159,7 +159,7 @@
    "source": "Business Recorder",
    "section": "",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "seen": 30
   },
   {
@@ -241,17 +241,35 @@
  ],
  "items": [
   {
-   "title": "Baloch Movement No Indian or Afghan Proxy, Says BLF Chief",
-   "link": "https://thebalochistanpost.net/2026/12/baloch-movement-no-indian-or-afghan-proxy-says-blf-chief/",
+   "title": "Action launched against Iranian SIM card users in Chagai",
+   "link": "https://www.brecorder.com/news/40455536/action-launched-against-iranian-sim-card-users-in-chagai",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-27T21:33:43.000Z",
-   "summary": "Balochistan Liberation Front (BLF) chief Dr Allah Nazar Baloch on Sunday rejected Islamabad’s portrayal of the Baloch independence movement as a proxy for India and Afghanistan and accused Pakistan of using the Reko Diq attack as a pretext...",
-   "image": null,
-   "source": "The Balochistan Post",
+   "date": "2026-12-28T00:03:56.000Z",
+   "summary": "QUETTA: Security agencies have launched a crackdown on the use of Iranian SIM cards in Taftan and surrounding areas of Chagai district after the presence of three Iranian mobile networks in the border region came to light. Signals from...",
+   "image": "https://i.brecorder.com/large/2024/07/04191436cfb3fb2.jpg",
+   "source": "Business Recorder",
+   "section": "",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [
+    "Balochistan"
+   ],
+   "tags": [],
+   "mining": false,
+   "chagaiSecurity": true,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
    "section": "Balochistan",
    "scope": "National",
-   "region": "Balochistan",
    "provinces": [
     "Balochistan"
    ],
@@ -265,6 +283,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Baloch Movement No Indian or Afghan Proxy, Says BLF Chief",
+   "link": "https://thebalochistanpost.net/2026/12/baloch-movement-no-indian-or-afghan-proxy-says-blf-chief/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-27T21:33:43.000Z",
+   "summary": "Balochistan Liberation Front (BLF) chief Dr Allah Nazar Baloch on Sunday rejected Islamabad’s portrayal of the Baloch independence movement as a proxy for India and Afghanistan and accused Pakistan of using the Reko Diq attack as a pretext...",
+   "image": null,
+   "source": "The Balochistan Post",
+   "region": "Balochistan",
    "press": false
   },
   {
@@ -21450,33 +21477,6 @@
    "image": null,
    "source": "The Express Tribune",
    "region": "Pakistan",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Uranium"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Hades, SkhidGZK sign MoU for uranium project development in Ukraine",
-   "link": "https://www.mining-technology.com/news/hades-skhidgzk-mou-uranium-development-ukraine/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-08T08:36:05.000Z",
-   "summary": "Munich-based extraction technology company Hades has signed a memorandum of understanding (MoU) with Ukraine's state-owned uranium producer SkhidGZK to jointly pursue the development of uranium deposits in Ukraine.",
-   "image": null,
-   "source": "Mining Technology",
-   "region": "Global",
    "press": false
   }
  ]
