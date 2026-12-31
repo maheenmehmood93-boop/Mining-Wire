@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:41:51.721Z",
+ "updated": "2026-12-31T06:38:02.304Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -124,7 +124,7 @@
    "source": "Dawn",
    "section": "Pakistan",
    "ok": true,
-   "items": 1,
+   "items": 0,
    "seen": 30
   },
   {
@@ -181,7 +181,7 @@
    "section": "",
    "ok": true,
    "items": 0,
-   "seen": 105
+   "seen": 127
   },
   {
    "source": "Pakistan Observer",
@@ -200,9 +200,8 @@
   {
    "source": "The Frontier Post",
    "section": "Chagai search",
-   "ok": true,
-   "items": 9,
-   "seen": 10
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "Daily Pakistan",
@@ -221,9 +220,8 @@
   {
    "source": "The Frontier Post",
    "section": "Safety search",
-   "ok": true,
-   "items": 3,
-   "seen": 10
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "Daily Pakistan",
@@ -241,6 +239,33 @@
   }
  ],
  "items": [
+  {
+   "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+   "link": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-31T06:18:25.000Z",
+   "summary": "Freeport-McMoRan and Southern Copper surge in overnight trading as Washington also sets the duty to double to 30% in 2028, with a year’s supply of copper already in the US.",
+   "image": null,
+   "source": "MINING.COM",
+   "section": "",
+   "scope": "International",
+   "region": "Global",
+   "provinces": [],
+   "tags": [
+    "Copper"
+   ],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
   {
    "section": "",
    "scope": "International",
@@ -21443,33 +21468,6 @@
    "summary": "Mohsin Naqvi, Sarfraz Bugti visit Reko Diq project",
    "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Naqvi.jpg",
    "source": "ARY News",
-   "region": "Pakistan",
-   "press": false
-  },
-  {
-   "section": "Pakistan",
-   "scope": "National",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": true,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Pakistan expects world support in fight against terrorism, PM tells federal cabinet after Reko Diq attack",
-   "link": "https://www.dawn.com/news/2049859/pakistan-expects-world-support-in-fight-against-terrorism-pm-tells-federal-cabinet-after-reko-diq-attack",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-08T14:10:46.000Z",
-   "summary": "Prime Minister Shehbaz Sharif on Tuesday said Pakistan expected the international community to “stand fully” with it in the fight against terrorism, as he spoke about the Reko Diq attack during a federal cabinet meeting. The attack on the...",
-   "image": "https://i.dawn.com/large/2026/12/08152436c250fd7.webp",
-   "source": "Dawn",
    "region": "Pakistan",
    "press": false
   }
