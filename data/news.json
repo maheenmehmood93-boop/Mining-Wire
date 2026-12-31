@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:38:02.304Z",
+ "updated": "2026-12-31T15:22:19.416Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -138,7 +138,7 @@
    "source": "The Express Tribune",
    "section": "Pakistan",
    "ok": true,
-   "items": 1,
+   "items": 2,
    "seen": 38
   },
   {
@@ -181,7 +181,7 @@
    "section": "",
    "ok": true,
    "items": 0,
-   "seen": 127
+   "seen": 178
   },
   {
    "source": "Pakistan Observer",
@@ -193,9 +193,8 @@
   {
    "source": "The Frontier Post",
    "section": "",
-   "ok": true,
-   "items": 0,
-   "seen": 10
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "source": "The Frontier Post",
@@ -240,17 +239,58 @@
  ],
  "items": [
   {
-   "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
-   "link": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+   "title": "New year's resolutions for miners navigating geopolitical risk in 2027",
+   "link": "https://www.mining.com/new-years-resolutions-for-miners-navigating-geopolitical-risk-in-2027/",
    "via": "",
    "viaUrl": "",
-   "date": "2026-12-31T06:18:25.000Z",
-   "summary": "Freeport-McMoRan and Southern Copper surge in overnight trading as Washington also sets the duty to double to 30% in 2028, with a year’s supply of copper already in the US.",
+   "date": "2026-12-31T12:57:00.000Z",
+   "summary": "The global race to secure critical minerals has brought mining companies closer to the corridors of political power than perhaps at any other time in recent history.",
    "image": null,
    "source": "MINING.COM",
    "section": "",
    "scope": "International",
    "region": "Global",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "title": "China backs Pakistan’s counterterrorism drive, eyes deeper CPEC cooperation",
+   "link": "https://tribune.com.pk/story/2648301/china-backs-pakistans-counterterrorism-drive-eyes-deeper-cpec-cooperation",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-31T07:16:33.000Z",
+   "summary": "Ambassador Jiang Zaidong says Beijing will support Islamabad's SCO presidency and boost AI, agriculture & mining ties",
+   "image": null,
+   "source": "The Express Tribune",
+   "section": "Pakistan",
+   "scope": "National",
+   "region": "Pakistan",
+   "provinces": [],
+   "tags": [],
+   "mining": true,
+   "chagaiSecurity": false,
+   "safetyType": "",
+   "country": "",
+   "exType": "",
+   "exMetals": [],
+   "exHighlight": "",
+   "exCountry": "",
+   "exRegion": "",
+   "press": false
+  },
+  {
+   "section": "",
+   "scope": "International",
    "provinces": [],
    "tags": [
     "Copper"
@@ -264,6 +304,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+   "link": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2026-12-31T06:18:25.000Z",
+   "summary": "Freeport-McMoRan and Southern Copper surge in overnight trading as Washington also sets the duty to double to 30% in 2028, with a year’s supply of copper already in the US.",
+   "image": null,
+   "source": "MINING.COM",
+   "region": "Global",
    "press": false
   },
   {
@@ -21415,60 +21464,6 @@
    "image": null,
    "source": "MINING.COM",
    "region": "Global",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "International",
-   "provinces": [],
-   "tags": [
-    "Rare earths"
-   ],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Rainbow Rare Earths says Phalaborwa PFS confirms low-cost production",
-   "link": "https://www.miningweekly.com/article/rainbow-rare-earths-says-phalaborwa-pfs-confirms-low-cost-production-2026-12-08",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-08T14:32:00.000Z",
-   "summary": "London-listed Rainbow Rare Earths has announced the results of a preliminary feasibility study (PFS) for its Phalaborwa rare earths project, in South Africa, with CEO George Bennett commenting that the project's strong economics...",
-   "image": null,
-   "source": "Mining Weekly",
-   "region": "Africa",
-   "press": false
-  },
-  {
-   "section": "",
-   "scope": "National",
-   "provinces": [
-    "Balochistan"
-   ],
-   "tags": [],
-   "mining": true,
-   "chagaiSecurity": false,
-   "safetyType": "",
-   "country": "",
-   "exType": "",
-   "exMetals": [],
-   "exHighlight": "",
-   "exCountry": "",
-   "exRegion": "",
-   "title": "Mohsin Naqvi, Sarfraz Bugti visit Reko Diq project",
-   "link": "https://arynews.tv/mohsin-naqvi-sarfraz-bugti-visit-reko-diq-project",
-   "via": "",
-   "viaUrl": "",
-   "date": "2026-12-08T14:26:06.000Z",
-   "summary": "Mohsin Naqvi, Sarfraz Bugti visit Reko Diq project",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Naqvi.jpg",
-   "source": "ARY News",
-   "region": "Pakistan",
    "press": false
   }
  ]
