@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:55:33.086Z",
+ "updated": "2027-01-02T00:46:42.864Z",
  "sources": [
   {
    "source": "MINING.COM",
@@ -32,9 +32,8 @@
   {
    "source": "International Mining",
    "section": "",
-   "ok": true,
-   "items": 12,
-   "seen": 12
+   "ok": false,
+   "error": "HTTP 415"
   },
   {
    "source": "Mining Weekly",
@@ -60,7 +59,7 @@
    "source": "Mining.com.au",
    "section": "",
    "ok": false,
-   "error": "HTTP 502"
+   "error": "fetch failed"
   },
   {
    "source": "MINING.COM",
@@ -79,32 +78,37 @@
   {
    "source": "GlobeNewswire",
    "section": "Drill results",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 13,
+   "seen": 20
   },
   {
    "source": "GlobeNewswire",
    "section": "Intersects",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 2,
+   "seen": 2
   },
   {
    "source": "GlobeNewswire",
    "section": "Mineral resource",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 10,
+   "seen": 20
   },
   {
    "source": "GlobeNewswire",
    "section": "Assay results",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 12,
+   "seen": 20
   },
   {
    "source": "GlobeNewswire",
    "section": "Exploration update",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "items": 14,
+   "seen": 19
   },
   {
    "source": "MINING.COM",
@@ -181,7 +185,7 @@
    "section": "",
    "ok": true,
    "items": 0,
-   "seen": 178
+   "seen": 91
   },
   {
    "source": "Pakistan Observer",
@@ -232,24 +236,14 @@
   {
    "source": "Chitral Times",
    "section": "",
-   "ok": true,
-   "items": 0,
-   "seen": 10
+   "ok": false,
+   "error": "HTTP 415"
   }
  ],
  "items": [
   {
-   "title": "Opinion: Mining needs curiosity, not converts",
-   "link": "https://www.northernminer.com/op-ed/opinion-mining-needs-curiosity-not-converts/1003903974/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2027-01-01T15:09:04.000Z",
-   "summary": "I've always found it fascinating that a diamond can become a declaration of love, gold a symbol of permanence and marble an expression of architectural...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [
     "Gold",
@@ -264,20 +258,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "Opinion: Mining needs curiosity, not converts",
+   "link": "https://www.northernminer.com/op-ed/opinion-mining-needs-curiosity-not-converts/1003903974/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2027-01-01T15:09:04.000Z",
+   "summary": "I've always found it fascinating that a diamond can become a declaration of love, gold a symbol of permanence and marble an expression of architectural...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
-   "title": "London Symposium video: Durrett sees $8,000 gold",
-   "link": "https://www.northernminer.com/news/london-symposium-video-durrett-sees-8000-gold/1003903966/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2027-01-01T14:30:54.000Z",
-   "summary": "Gold could reach $8,000 per oz. and silver $200 per oz. as mounting government debt and the fragility of the U.S. bond market drive investors...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [
     "Gold",
@@ -292,20 +286,20 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "London Symposium video: Durrett sees $8,000 gold",
+   "link": "https://www.northernminer.com/news/london-symposium-video-durrett-sees-8000-gold/1003903966/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2027-01-01T14:30:54.000Z",
+   "summary": "Gold could reach $8,000 per oz. and silver $200 per oz. as mounting government debt and the fragility of the U.S. bond market drive investors...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
-   "title": "How the top 50 miners fared in 2026",
-   "link": "https://www.northernminer.com/news/how-the-top-20-miners-fared-in-2026/1003903978/",
-   "via": "",
-   "viaUrl": "",
-   "date": "2027-01-01T14:09:04.000Z",
-   "summary": "The world’s 50 most valuable miners have shed $827 billion (C$1.19 trillion) in market value since peaking at a record $2.75 trillion on Feb. 27,...",
-   "image": null,
-   "source": "The Northern Miner",
    "section": "",
    "scope": "International",
-   "region": "North America",
    "provinces": [],
    "tags": [],
    "mining": true,
@@ -317,6 +311,15 @@
    "exHighlight": "",
    "exCountry": "",
    "exRegion": "",
+   "title": "How the top 50 miners fared in 2026",
+   "link": "https://www.northernminer.com/news/how-the-top-20-miners-fared-in-2026/1003903978/",
+   "via": "",
+   "viaUrl": "",
+   "date": "2027-01-01T14:09:04.000Z",
+   "summary": "The world’s 50 most valuable miners have shed $827 billion (C$1.19 trillion) in market value since peaking at a record $2.75 trillion on Feb. 27,...",
+   "image": null,
+   "source": "The Northern Miner",
+   "region": "North America",
    "press": false
   },
   {
